@@ -57,3 +57,15 @@ public class ConsoleLogAction extends AbstractAction<ConsoleLog> {
         }
 }
 ```
+
+Finally, we need to tell the engine that exists a relation between `ConsoleLog` and `ConsoleLogAction`. We do that modifying [binds.json](https://github.com/e-ucm/ead/blob/master/assets/binds.json?source=cc), adding.
+
+```
+    ...
+    [es.eucm.ead.schema.actions, es.eucm.ead.core.actions],
+    [Transform, TransformAction],
+    ...
+    [ConsoleLog, ConsoleLogAction]
+```
+
+This bind also sets automatically the alias of class `ConsoleLog` to `consolelog`, use in the `class` attribute in the json definition. This attribute is necessary while reading the json.
