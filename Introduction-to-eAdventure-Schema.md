@@ -107,7 +107,6 @@ And wee need to add it to the the scene element definition, so `scene.json` will
   }
   ]
 }
-}
 ```
 
  
