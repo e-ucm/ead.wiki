@@ -68,4 +68,4 @@ Finally, we need to tell the engine that exists a relation between `ConsoleLog` 
     [ConsoleLog, ConsoleLogAction]
 ```
 
-This bind also sets automatically the alias of class `ConsoleLog` to `consolelog`, use in the `class` attribute in the json definition. This attribute is necessary while reading the json.
+This bind also sets automatically the alias of class `ConsoleLog` to `consolelog`, used in the `class` attribute in the json definition. This attribute is necessary while reading the json.
