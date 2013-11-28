@@ -1,5 +1,13 @@
 You can add new functionalitites to the eAdventure Schema in two different ways: creating a wrapper around some existing functionality, or creating a totally new functionality.
 
+Either way, you need to create a new JSON Schema file in the [schema package](https://github.com/e-ucm/ead/tree/master/schema/src/main/resources).
+
+To regenerate all the Java model associated with the schema, you need to use maven:
+
+```
+mvn clean generate-sources -pl :schema
+```
+
 ## Wrapper around some functionality
 
 To exemplify this, we are going to take [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actions/Spin.java?source=cc) action as example.
