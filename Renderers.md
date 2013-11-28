@@ -1,4 +1,4 @@
-Renderers are used for scene elements to represent themselves.
+Renderers are used by scene elements to represent themselves.
 
 ## Image
 * class: image
