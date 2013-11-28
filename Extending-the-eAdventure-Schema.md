@@ -42,5 +42,11 @@ public class SpinConversor implements Conversor<Spin> {
 
 eAdventure Schema can be extended through 2 types of elements: [actions](https://github.com/e-ucm/ead/wiki/Actions) and [renderers](https://github.com/e-ucm/ead/wiki/Actions).
 
+All extensions are defined by two parts:
+* **The schema part** (and the Java class auto-generated associated), defining all the attributes for the extension
+* And **the engine part**, defining the dynamic behavior in the engine.
+
+For example, for Image renderer, we have the [Image JSON schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/image.json?source=cc) (and the [Image Java Class](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/renderers/Image.java?source=cc)) and the [Image Renderer](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/core/renderers/ImageRenderer.java?source=cc) in the engine.
+
 * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
 * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
