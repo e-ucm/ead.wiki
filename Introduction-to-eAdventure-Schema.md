@@ -12,12 +12,96 @@ All scene elements contains a list of [behaviors](https://github.com/e-ucm/ead/w
 # An example
 To define a game, we need to define the [Game Folder Structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure).
 
-**NOTE:** For all json files, we use the simplified json notation with no double quotes, which is parseable by eAdventure json reader.
+**NOTE:** For all json files, we use the simplified json notation with no double quotes, which is parseable by eAdventure json reader. The double quotes notation is also parseable.
 
+We want to define a game, wit a camera view of 800x600,
+
+`game.json`:
+```
+{
+   width:800,
+   height:600,
+   initialScene:scene1
+}
+```
+
+then, we define initial scene:
+`scenes/scene1.json`:
+```
+{
+  children:[
+   // Scene element 1 (Background)
+  {
+    renderer:{
+      class:image,
+      uri:"images/scenebg800x600.png"
+  },
+  // Scene element 2 (Character)
+  {		
+    transformation:{
+      x:295,
+      y:208
+    },
+    renderer:{
+      class:image,
+      uri:"images/character.png"
+    }
+  }
+  ]
+}
+```
+This scene contains 2 scene elements, a background and a character. The background has no transformation, meaning that it will be positioned in 0x0, which is what we want, since the scene element renders a image (scenebg800x600) that fills all the scene. The character is situated in position x and y, and its represented by the a renderer of type image (character.png).
+
+Now say we want to take the player to another scene when clicking on the character. For that, we need to define a behavior like this:
 
 ```
 {
-   
+   input:{
+     class:touch,
+     event:touchDown
+    },
+    action:{
+     class:goscene,
+     name:scene2
+    }
+}
+```
+
+And wee need to add it to the the scene element definition, so `scene.json` will look like this:
+```
+{
+  children:[
+   // Scene element 1 (Background)
+  {
+    renderer:{
+      class:image,
+      uri:"images/scenebg800x600.png"
+  },
+  // Scene element 2 (Character)
+  {
+    behaviors:[
+     // Go to scene 2 when touch down (clicked)
+     {
+       input:{
+         class:touch,
+         event:touchDown
+       },
+       action:{
+         class:goscene,
+         name:scene2
+       }
+      }
+    ],
+    transformation:{
+      x:295,
+      y:208
+    },
+    renderer:{
+      class:image,
+      uri:"images/character.png"
+    }
+  }
+  ]
 }
 ```
 
