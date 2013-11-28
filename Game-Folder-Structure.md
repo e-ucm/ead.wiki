@@ -1,4 +1,4 @@
-eAdventure games follow the next folde structure:
+eAdventure games follow the next folder structure:
 
 ```
 |-game.json
