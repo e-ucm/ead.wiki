@@ -1,1 +1,1 @@
-Scene Elements
+Scene elements are interactive elements in a scene. They can have [actions](https://github.com/e-ucm/ead/wiki/Actions) and [behaviors](https://github.com/e-ucm/ead/wiki/Behaviors).
