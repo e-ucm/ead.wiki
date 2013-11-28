@@ -9,6 +9,10 @@ Scene elements also contains a list of [actions](https://github.com/e-ucm/ead/wi
 
 All scene elements contains a list of [behaviors](https://github.com/e-ucm/ead/wiki/Behaviors), defining which [actions](https://github.com/e-ucm/ead/wiki/Actions) are launched when the scene element receives an input event (touch down, mouse moved...).
 
+All the eAdventure JSON schema is in [schema project resources](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources). Any new type of element or any modification of the existing ones must be done there. 
+
+This schema is use to automatically generate all the eAdventure Schema Java classes ( in [es.eucm.ead.schema package](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/)). As said, these classes are auto generated, in they should never be modified by hand.
+
 # An example
 To define a game, we need to define the [Game Folder Structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure).
 
