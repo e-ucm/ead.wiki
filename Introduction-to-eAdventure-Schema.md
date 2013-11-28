@@ -1,5 +1,5 @@
 # Introduction
-eAdventure games are defined using several types of elements. A game is a set of [scenes](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/Scene.java?source=cc) the player explores.
+eAdventure games are defined using several types of elements. Essentially, an eAdventure game is a set of [scenes](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/Scene.java?source=cc) the player explores.
 
 Each scene is compound of [scene elements](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/SceneElement.java?source=cc). These are the game objects present in the scene. A scene element can be a background, a character, an item... Scene elements have an initial 2D [transformation](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/components/Transformation.java?source=cc) that sets its position, scale, rotation and color in the scene. 
 
