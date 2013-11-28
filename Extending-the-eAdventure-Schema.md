@@ -1,5 +1,35 @@
-The eAdventure Schema can add new functionalities and elements in two different ways: creating a wrapper around some existing functionality, or creating a totally new functionality.
+You can add new functionalitites to the eAdventure Schema in two different ways: creating a wrapper around some existing functionality, or creating a totally new functionality.
 
 ## Wrapper around some functionality
+
+To exemplify this, we are going to take [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actions/Spin.java?source=cc) action as example.
+
+Spin action is an extension of [Transform](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actions/Transform.java?source=cc).
+
+We need to tell the [EditorConversor](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/core/conversors/EditorConversor.java) how to to transform a spin action into a transform action.
+
+```java
+editorConversor.setConversor(Spin.class, new SpinConversor());
+```
+
+```java
+public class SpinConversor implements Conversor<Spin> {
+	@Override
+	public Object convert(Spin s) {
+		Transform t = EAdEngine.factory.newInstance(Transform.class);
+		t.setRelative(true);
+		t.setDuration(s.getDuration());
+		Transformation tr = EAdEngine.factory.newInstance(Transformation.class);
+		tr.setScaleY(0);
+		tr.setScaleX(0);
+		tr.setRotation(s.getSpins() * 360);
+		t.setLoop(true);
+		t.setTransformation(tr);
+		return t;
+	}
+}
+```
+
+## Creating new functionalities
 
 eAdventure Schema can be extended through 2 types of elements: [actions](https://github.com/e-ucm/ead/wiki/Actions) and [renderers](https://github.com/e-ucm/ead/wiki/Actions).
