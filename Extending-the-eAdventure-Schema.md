@@ -41,3 +41,6 @@ public class SpinConversor implements Conversor<Spin> {
 ## Creating new functionalities
 
 eAdventure Schema can be extended through 2 types of elements: [actions](https://github.com/e-ucm/ead/wiki/Actions) and [renderers](https://github.com/e-ucm/ead/wiki/Actions).
+
+* [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
+* [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
