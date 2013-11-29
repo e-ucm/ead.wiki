@@ -1,4 +1,3 @@
-## Downloading the code
 
 ``
 git clone 
