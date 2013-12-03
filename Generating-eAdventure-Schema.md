@@ -35,12 +35,12 @@ We can use a template to simplify this process:
 ```
 {
   transformation:{
-    x:<x>,
-    y:<y>
+    x:${x},
+    y:${y}
   },
   renderer:{
     class:image,
-    uri:"<uri>"
+    uri:"${uri}"
   }
 }
 ```
