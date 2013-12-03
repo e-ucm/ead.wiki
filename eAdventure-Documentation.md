@@ -13,3 +13,6 @@
 * [Extending the eAdventure Schema](https://github.com/e-ucm/ead/wiki/Extending-the-eAdventure-Schema)
     * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
     * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
+
+## eAdventure Editor
+* [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
