@@ -13,6 +13,12 @@ The eAdventure JSON schema (see http://json-schema.org/ for more info about the 
 
 This schema is used to automatically generate all the eAdventure Schema Java classes (see  [es.eucm.ead.schema package](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/)). As said, these classes are auto generated, and they should never be modified manually (modify the schema instead).
 
+However, the schema can be generated through Maven:
+
+```
+mvn clean generate-sources -Pgenerate-schema
+```
+
 # An example
 To define a game, we need to define the [Game Folder Structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure).
 
