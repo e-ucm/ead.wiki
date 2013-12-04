@@ -7,3 +7,7 @@ To update skins and process resources in `assets/skins-raw` to transform it in a
 ```
 mvn install -pl :build-tools -Pgenerate-skin
 ```
+In code, you can access to the current editor Skin via:
+```java
+EAdEngine.assets.getSkin();
+```
