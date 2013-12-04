@@ -16,3 +16,4 @@
 
 ## eAdventure Editor
 * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
+* [Skins](https://github.com/e-ucm/ead/wiki/Skins)
