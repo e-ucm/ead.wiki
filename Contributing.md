@@ -2,3 +2,7 @@ To send contributions, you must ensure that the code is correctly formatted and 
 ```
 mvn compile
 ```
+
+## Loggers
+
+To create log messages, we [use libgdx logging](https://github.com/libgdx/libgdx/wiki/Logging).
