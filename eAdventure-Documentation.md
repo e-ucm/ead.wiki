@@ -1,5 +1,5 @@
 * [Downloading the code](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
-    * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
+* [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
 
 ## eAdventure Schema
 * [Introduction to eAdventure Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
