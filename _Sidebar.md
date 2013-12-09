@@ -14,5 +14,6 @@
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
+* [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
 
 
