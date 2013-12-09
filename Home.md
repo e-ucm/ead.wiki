@@ -15,7 +15,7 @@
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
     * Stage
     * Scene
-    * Factory
+    * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
     * IO
         * File Resolver
     * Assets
