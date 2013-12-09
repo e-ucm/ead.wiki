@@ -17,6 +17,7 @@
     * Scene
     * Factory
     * IO
+        * File Resolver
     * Assets
     * Elements
         * Actors
