@@ -5,7 +5,7 @@ Either way, you need to create a new JSON Schema file in the [schema package](ht
 To regenerate all the Java model associated with the schema, you need to use maven:
 
 ```
-mvn clean generate-sources -pl :schema
+mvn generate-sources -Pgenerate-schema
 ```
 
 ## Wrapper around some functionality
