@@ -77,5 +77,9 @@ We have also developers working on Windows. It should be easy for you to get ead
 * To import the Maven project, on Eclipse click **File**>**Import**>**Maven**>**Import existing Maven project** and select the main folder where you cloned the eAdventure repo. Eclipse may also ask you to install new Maven-related plugins, but the process is pretty straightforward. 
 * A good while after (take into account that Maven needs to resolve and download all dependencies), you will get 10 different projects in your Eclipse. **(AÑADIR DESCRIPCIÓN DE CADA PROYECTO)**
 
+### Eclipse and Android Projects
+
+In order to simplify the integration between m2eclipse (Maven integration for Eclipse) and Android, it is recommended to install the plugins [Eclipse m2e plugins](http://rgladwell.github.io/m2e-android/).
+
 #Troubleshooting
 Don't be scared if along the way Eclipse prompts an error on the maven-java-formatter-plugin:0.3.1. That may mean you just need to update your Google plugins on eclipse. **(NOTA PARA MI: PROBAR SOBRE MÁQUINA VIRTUAL. DA LA SENSACIÓN DE QUE LA VERSIÖN DE LOS PLUGINS DE GOOGLE INFLUYE Y MUCHO, PERO AHORA MISMO ES IMPOSIBLE SABERLO CON CERTEZA)**
