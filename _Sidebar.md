@@ -1,1 +1,18 @@
-Sidebar Test
+* [Downloading the code](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
+* [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
+* [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
+    * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
+    * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)
+    * Element types
+        * [Scenes](https://github.com/e-ucm/ead/wiki/Scenes)
+        * [Scene Elements](https://github.com/e-ucm/ead/wiki/Scene-Elements)
+        * [Renderers](https://github.com/e-ucm/ead/wiki/Renderers)
+        * [Actions](https://github.com/e-ucm/ead/wiki/Actions)
+        * [Behaviors](https://github.com/e-ucm/ead/wiki/Behaviors)
+    * [Extending the eAdventure Schema](https://github.com/e-ucm/ead/wiki/Extending-the-eAdventure-Schema)
+        * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
+        * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
+* [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
+    * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
+
+
