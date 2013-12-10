@@ -22,7 +22,7 @@ Relation between schema objects and engine objects are defined into config file 
 ]
 ```
 
-All engine elements must implement [Element](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/Element.java?source=cc). To obtain the engine element representing a schema object, you can use:
+All engine elements must implement [Engine Object](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/EngineObject.java?source=cc). To obtain the engine element representing a schema object, you can use:
 
 ```java
 EngineObject engineObject = Engine.factory.get(schemaObject);
@@ -31,7 +31,7 @@ EngineObject engineObject = Engine.factory.get(schemaObject);
 Inside the get, the factory calls:
 
 ```java
-engineObject.setElement(schemaObject);
+engineObject.setSchema(schemaObject);
 ```
 This method only sets the schema object represented by the engine object, and might or might not call the `initialize` method.
 
