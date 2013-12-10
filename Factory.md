@@ -21,3 +21,18 @@ Relation between schema objects and engine objects are defined into config file 
     [Touch]
 ]
 ```
+
+All engine elements must implement [Element](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/Element.java?source=cc). To obtain the engine element representing a schema object, you can use:
+
+```java
+EngineObject engineObject = Engine.factory.get(schemaObject);
+```
+
+Inside the get, the factory calls:
+
+```java
+engineObject.setElement(schemaObject);
+```
+This method only sets the schema object represented by the engine object, and might or might not call the `initialize` method.
+
+The `initialize` method should be used to build the engine object form the schema object.
