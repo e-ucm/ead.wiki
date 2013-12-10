@@ -14,7 +14,7 @@
         * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
-    * [Files paths and FileResolver]((https://github.com/e-ucm/ead/wiki/File-paths)
+    * [Files paths and FileResolver](https://github.com/e-ucm/ead/wiki/File-paths)
     * Stage
     * Scene
     * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
