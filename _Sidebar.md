@@ -1,6 +1,7 @@
 * [Downloading the code](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
 * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
+     * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
     * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
     * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)

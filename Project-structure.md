@@ -28,6 +28,8 @@ Editor contains the eAdventure game editor, and includes 3 subprojects, **core**
 
 Although not a maven project per se, assets contain all the resources used by the different projects, following the [libgdx project structure](https://github.com/libgdx/libgdx/wiki/Manual-project-setup#asset-folder-setup)
 
+[Internationalization](https://github.com/e-ucm/ead/wiki/i18n) (abbreviated i18n) is also performed via assets
+
 # mockup
 
 Mockup contains an experimental android editor to quickly generate eAdventure mockup games.
