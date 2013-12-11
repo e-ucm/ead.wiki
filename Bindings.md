@@ -20,13 +20,13 @@ Example:
 [SceneElement, SceneElementActor]
 ```
 
-This produce a binding event (transmitted to all BindListener registered in BindLoader) relating schema class es.eucm.ead.schema.actors.SceneElement with engine class es.eucm.ead.engine.actors.SceneElementActor, and the alias "scenelement". **Alias are always the name of the class in lowercase**.
+This produce a binding event (transmitted to all `BindingListener`s registered in `BindingLoader`) relating schema class es.eucm.ead.schema.actors.SceneElement with engine class es.eucm.ead.engine.actors.SceneElementActor, and the alias "scenelement". **Alias are always the name of the class in lowercase**.
 
-In binds, the engine part is optional. If the engine part is not specified, the bind event (method BindListener#bind(String, Class, Class) is only called the alias and the class. Example:
+In bindings, the engine part is optional. If the engine part is not specified, the binding event (method BindingListener#bind(String, Class, Class) is only called with the alias and the class. Example:
 
 ```javascript
 [es.eucm.ead.schema.behaviors],
 [Behavior]
 ```
 
-This produces a bind event relating the schema class es.eucm.ead.schema.behaviors.Behavior to the alias "behavior".
+This produces a binding event relating the schema class es.eucm.ead.schema.behaviors.Behavior to the alias "behavior".
