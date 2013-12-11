@@ -9,5 +9,5 @@ We define three types of paths, according to their location:
 To access a file with any of these 3 conventions, you can use the assets object:
 
 ```java
-FileHandle fh = EAdEngine.assets.resolve(path);
+FileHandle fh = Engine.assets.resolve(path);
 ```
