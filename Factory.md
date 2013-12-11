@@ -14,11 +14,7 @@ Relation between schema objects and engine objects are defined into config file 
 
     [es.eucm.ead.schema.actions, es.eucm.ead.engine.actions],
     [Transform, TransformAction],
-    [GoScene, GoSceneAction],
-
-    [es.eucm.ead.schema.behaviors],
-    [Behavior],
-    [Touch]
+    [GoScene, GoSceneAction]
 ]
 ```
 There are two types of lines: those that define packages, and those that define actual bindings. Package lines are those that contain `.`s somewhere. They define package-lookups for all lines until the next package-line. Class-lines describe what schema-class (in the currently-active schema-package) will be bound to what engine-class (in the currently-active engine package). 
