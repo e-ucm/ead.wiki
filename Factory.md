@@ -21,6 +21,8 @@ There are two types of lines: those that define packages, and those that define 
 
 Engine classes and packages can be omitted; in this case, the class-line will only be defining an alias (without any direct engine object). This is useful when the containing engine-object already does whatever is needed to render the corresponding schema object.
 
+[More information about binding schema objects with engine objects.](https://github.com/e-ucm/ead/wiki/Bindings)
+
 All engine elements must implement [Engine Object](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/EngineObject.java?source=cc). To obtain the engine element representing a schema object, you can use:
 
 ```java
