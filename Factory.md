@@ -21,7 +21,9 @@ Relation between schema objects and engine objects are defined into config file 
     [Touch]
 ]
 ```
-There are two types of lines: those that define packages, and those that define actual bindings. Package lines are those that contain `.`s somewhere. They define package-lookups for all lines until the next package-line. Class-lines describe what schema-class (in the currently-active schema-package) will be bound to what engine-class (in the currently-active schema package). 
+There are two types of lines: those that define packages, and those that define actual bindings. Package lines are those that contain `.`s somewhere. They define package-lookups for all lines until the next package-line. Class-lines describe what schema-class (in the currently-active schema-package) will be bound to what engine-class (in the currently-active engine package). 
+
+Engine classes and packages can be omitted; in this case, the class-line will only be defining an alias (without any direct engine object). This is useful when the containing engine-object already does whatever is needed to render the corresponding schema object.
 
 All engine elements must implement [Engine Object](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/EngineObject.java?source=cc). To obtain the engine element representing a schema object, you can use:
 
