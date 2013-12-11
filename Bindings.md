@@ -1,4 +1,4 @@
-Binds are set in binds.json.
+Bindings are set in `bindings.json`.
  
 The format for this file is:
 
@@ -20,7 +20,7 @@ Example:
 [SceneElement, SceneElementActor]
 ```
 
-This produce a bind event (transmitted to all BindListener registered in BindLoader) relating schema class es.eucm.ead.schema.actors.SceneElement with engine class es.eucm.ead.engine.actors.SceneElementActor, and the alias "scenelement". **Alias are always the name of the class in lowercase**.
+This produce a binding event (transmitted to all BindListener registered in BindLoader) relating schema class es.eucm.ead.schema.actors.SceneElement with engine class es.eucm.ead.engine.actors.SceneElementActor, and the alias "scenelement". **Alias are always the name of the class in lowercase**.
 
 In binds, the engine part is optional. If the engine part is not specified, the bind event (method BindListener#bind(String, Class, Class) is only called the alias and the class. Example:
 
