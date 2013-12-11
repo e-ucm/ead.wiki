@@ -6,7 +6,7 @@ We define three types of paths, according to their location:
 
 * **Game project paths**: Each game project is stored in a [folders structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure). We can access game files using a path that no starts with `/` or `X:`. The final path will be the result of concatenating the game project path and the given path. E.g., if the game folder is in `/home/anserran/mygame` and I ask for the file `game.json`, I'll obtain a file resolver pointing to `/home/anserran/mygame/game.json`. As fallback, **if the file doesn't exist, is treated as an internal path**. If the game path starts with `@`, path will be treated as internal instead of absolute. For example, if game path is set to `@mygame` and I ask for the file `game.json`, the file resolver will return a file handle pointing to the internal file `mygame/game.json` (imitating ClassLoader.getResource() in Java).
 
-To access a file with any of these 3 conventions, you can use the assets object:
+To access a file, you can use the assets object:
 
 ```java
 FileHandle fh = Engine.assets.resolve(path);
