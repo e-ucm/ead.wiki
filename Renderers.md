@@ -33,7 +33,7 @@ The types of shapes supported by eAdventure are:
 * class: rectangle
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/rectangle.json)
 
-A rectangle, with a width and height.
+A rectangle, with bounds (left, right, top and bottom).
 
 ### Circle
 * class: circle
