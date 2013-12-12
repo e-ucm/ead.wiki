@@ -17,7 +17,7 @@
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
     * [Files paths and FileResolver](https://github.com/e-ucm/ead/wiki/File-paths)
     * [Binding Schema elements with Engine elements](https://github.com/e-ucm/ead/wiki/Bindings)
-    * Stage
+    * Stage and coordinates system
     * Scene
     * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
     * IO
