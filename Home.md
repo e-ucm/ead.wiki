@@ -15,7 +15,7 @@
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
     * Stage
-    * Scene
+    * [Scene Manager](https://github.com/e-ucm/ead/wiki/Scene-Manager)
     * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
     * IO
         * File Resolver
