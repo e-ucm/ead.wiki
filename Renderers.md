@@ -39,7 +39,7 @@ A rectangle, with bounds (left, right, top and bottom).
 * class: circle
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/circle.json)
 
-A circle, with a center and a radius.
+A circle, with a radius.
 
 ### Polygon
 * class: polygon
