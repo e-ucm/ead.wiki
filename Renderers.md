@@ -23,7 +23,7 @@ fill;border
 ```
 If the string doesn't contain `;`, the whole string is interpreted as fill. There are two types of fills:
 * **Color**: represented with a string following the hex format `RRGGBBAA` or `RRGGBB` is alpha is `FF`.
-* **Linear gradient**: with two colors associated to two points, represented with a string following the format `RRGGBBAA:RRGGBBAA:x0:y0:x1:y1`. Again, alpha can be omitted in the color if its vavlue is `FF`. 
+* **Linear gradient**: with two colors associated to two points, represented with a string following the format `RRGGBBAA:RRGGBBAA:x0:y0:x1:y1`. 
 
 The param `border` only supports color.
 
