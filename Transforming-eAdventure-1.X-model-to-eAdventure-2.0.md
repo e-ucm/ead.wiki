@@ -1,1 +1,0 @@
-Documentation pages to show how pieces of the old (eAdventure 1.X) model transforms to the new one.
