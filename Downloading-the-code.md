@@ -64,7 +64,7 @@ cd /opt/android-sdk
 ### Windows installation instructions
 We have also developers working on Windows. It should be easy for you to get eadventure running on this OS as well. 
 
-* First, make sure you have a Java Development Toolkit (JDK) installed and properly set up. You recommend using Oracle's, but only version 6. [Click here for Oracle's JDK 6 (u45)](http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR) . You can also try using OpenJDK 6 for Windows, although we haven't tested it yet [Click here to get the unofficial OpenJDK 6 installers for Windows](https://github.com/alexkasko/openjdk-unofficial-builds#openjdk-unofficial-installers-for-windows-linux-and-mac-os-x) .
+* First, make sure you have a Java Development Toolkit (JDK) installed and properly set up. We recommend using Oracle's, but only version 7. Although we compile to source level 1.6, there's a bug in Oracle's JDK6 that will break the compile process of eAdventure. [Download JDK 7 from here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnes)
 * After installing JDK, make sure you add JDK_PATH\bin to your PATH environmental variable, and that you create an environmental variable called JAVA_HOME that points to the path where you installed JDK.
 * Next, install Apache Maven 3.0.5. You can get it [from here](http://maven.apache.org/download.cgi). Follow the instructions provided there.
 * NOTE: Make sure you have properly set up the "M2_HOME" variable before you go on.
