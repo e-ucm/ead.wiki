@@ -17,7 +17,7 @@ A static image, that is contained in an atlas.
 
 A shape, with a defined paint. Shape is an abstract element, and can be particularized to rectangles, circles and polygons.
 
-Paint is a string, representing the paint mode for the border and the fill of the shape. Follows the following syntax:
+Paint is a string, representing the paint mode for the border and the fill of the shape. Paints follow the next syntax:
 ```
 fill;border
 ```
