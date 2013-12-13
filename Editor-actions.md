@@ -1,0 +1,1 @@
+Editor actions represent behaviors we can invoke in the editor.
