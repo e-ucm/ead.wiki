@@ -1,3 +1,9 @@
+###Introduction
+
+###How it was (the old eAdventure model)
+
+###How it is imported (to the new eAdventure game scheme)
+
 ## eAdventure 1.X DTD fragment
 ```
 <!ELEMENT videoscene (documentation?, effect?,resources+, name, ( end-game? | next-scene* ))>
