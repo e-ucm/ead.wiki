@@ -30,4 +30,4 @@ The folder `scenes` contains all the [Scene](https://github.com/e-ucm/ead/blob/m
 
 This specification supports recursion as well. Under the 'subgames' folder there can also be other games stored each one in a separate subfolder following the same scheme. This allows reusing game pieces across games.
 
-_NOTE: The recursive specification of games through subgames is not currently supported._
+_NOTE: The recursive specification of games through subgames is not implemented yet._
