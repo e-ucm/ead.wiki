@@ -1,6 +1,7 @@
 # eAdventure 1.X DTD fragment
 
 <!ELEMENT videoscene (documentation?, effect?,resources+, name, ( end-game? | next-scene* ))>
+
 <!ATTLIST videoscene
 	id ID #REQUIRED
 	start (yes | no) "no"
