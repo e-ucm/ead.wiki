@@ -2,14 +2,6 @@ eAdventure games follow the next folder structure:
 
 ```
 |-game.json
-|-subgames
-      |- subgame1
-           |- subgame1.json
-           |- scenes
-           |- atlas
-           |- images
-      |- subgame2
-          ...
 |-scenes
       |- onescene.json
       |- anotherscene.json
@@ -21,6 +13,15 @@ eAdventure games follow the next folder structure:
 |-images
       |- bg.png
       |- ...
+|-subgames
+      |- subgame1
+           |- subgame1.json
+           |- scenes
+           |- atlas
+           |- images
+           |- subgames
+      |- subgame2
+          ...
 ```
 **NOTE:** All json files **(can o must? Revisar)** can follow a simplified json notation with no double quotes.
 
