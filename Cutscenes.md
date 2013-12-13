@@ -1,4 +1,4 @@
-# eAdventure 1.X DTD fragment
+## eAdventure 1.X DTD fragment
 ```
 <!ELEMENT videoscene (documentation?, effect?,resources+, name, ( end-game? | next-scene* ))>
 
@@ -26,3 +26,5 @@
 	transitionType CDATA "0"
 >
 ```
+
+## eAdventure 2.0 JSON Schema
