@@ -1,5 +1,5 @@
 # eAdventure 1.X DTD fragment
-``
+```
 <!ELEMENT videoscene (documentation?, effect?,resources+, name, ( end-game? | next-scene* ))>
 
 <!ATTLIST videoscene
@@ -25,4 +25,4 @@
 	transitionTime CDATA "0"
 	transitionType CDATA "0"
 >
-``
+```
