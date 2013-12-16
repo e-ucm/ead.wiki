@@ -13,13 +13,13 @@ git clone https://github.com/eucm/ead
 But before you do that, you may want to check that you have all the necessary to run & develop eAdventure. 
 ## General Requirements
 Please check you comply with the following requirements before you go on:
-* [Maven 3.0.5](http://maven.apache.org/docs/3.0.5/release-notes.html)
+* [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html)
 * Set ANDROID_HOME enviroment pointing to Android SDK
 * Install Andrioid SDK Platform Level 15
 
 ### Specific Ubuntu 13.04 64 bits installation instructions for Android support
 Right now, most of our developers are working on Ubuntu, using different IDEs (some use Eclipse, others use Netbeans and we even have IntelliJ fans :). So, if you work on Ubuntu, it should be easy for you to get all settled with your favourite IDE by following the next instructions:
-* Install [Maven 3.0.5](http://maven.apache.org/docs/3.0.5/release-notes.html)
+* Install [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html)
 * Install JDK >= 6: ``sudo apt-get install openjdk-6-jdk``
 * Install Android SDK:
 ```
@@ -66,7 +66,7 @@ We have also developers working on Windows. It should be easy for you to get ead
 
 * First, make sure you have a Java Development Toolkit (JDK) installed and properly set up. We recommend using Oracle's, but only version 7. Although we compile to source level 1.6, there's a bug in Oracle's JDK6 that will break the compile process of eAdventure. [Download JDK 7 from here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnes)
 * After installing JDK, make sure you add JDK_PATH\bin to your PATH environmental variable, and that you create an environmental variable called JAVA_HOME that points to the path where you installed JDK.
-* Next, install Apache Maven 3.0.5. You can get it [from here](http://maven.apache.org/download.cgi). Follow the instructions provided there.
+* Next, install Apache Maven 3.1.1. You can get it [from here](http://maven.apache.org/download.cgi). Follow the instructions provided there.
 * NOTE: Make sure you have properly set up the "M2_HOME" variable before you go on.
 * Get a Git client to download the code. For example, you could use SourceTree, which you can download for free [clicking here](http://www.sourcetreeapp.com/).
 * Use your client to clone the repo and select the branch you want to checkout (see above for description on branches). You will need to input the next URL: https://github.com/e-ucm/ead.git.
