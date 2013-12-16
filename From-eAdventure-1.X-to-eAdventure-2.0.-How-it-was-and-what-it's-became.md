@@ -10,7 +10,7 @@ Each functionality is divided in one, single page. Each page follows the same st
 
 [Importing... scenes](https://github.com/e-ucm/ead/wiki/Importing...-scenes)
 
-[Importing... items, set-items and characters](https://github.com/e-ucm/ead/wiki/Importing...-items,-set-items-and-characters-(and-the-player))
+[Importing... items, set-items and characters](https://github.com/e-ucm/ead/wiki/Importing...-items,-set-items-and-characters)
 
 [Importing... exits and active areas](https://github.com/e-ucm/ead/wiki/Importing...-exits-and-active-areas)
 
