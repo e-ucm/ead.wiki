@@ -7,8 +7,13 @@ Through these pages, we explain how all the different eAdventure functionalities
 Each functionality is divided in one, single page. Each page follows the same structure: first, we introduce the feature (e.g. how the cutscenes worked). Then we describe the piece of DTD that specified that feature in the old eAdventure model. Finally we describe how that code is imported to the new game scheme.
 
 [Importing... cutscenes](https://github.com/e-ucm/ead/wiki/Importing...-cutscenes-and-books)
+
 [Importing... scenes](https://github.com/e-ucm/ead/wiki/Importing...-scenes)
+
 [Importing... items, set-items and characters](https://github.com/e-ucm/ead/wiki/Importing...-items,-set-items-and-characters-(and-the-player))
+
 [Importing... exits and active areas](https://github.com/e-ucm/ead/wiki/Importing...-exits-and-active-areas)
+
 [Importing... actions](https://github.com/e-ucm/ead/wiki/Importing...-actions)
+
 [Importing... chapters](https://github.com/e-ucm/ead/wiki/Importing...-chapters)
