@@ -1,8 +1,4 @@
-The first thing you need to know is that we are developing eAdventure on different branches now. The most stable code is always under the **master** branch, while the other branches hold code we are currently working on. We organize these branches according to milestones defined in our roadmap.
-
-At the moment, you can find two different branches on our GitHub repo:
-* **master** As said, the most stable code is always here. Currently, it contains...**(Convendría describir, aquí o en otro sitio, qué es lo que puede encontrar el usuario ahora mismo. Qué debería funcionar y que nó debería funcionar. También indicar una forma de comprobar que el proyecto funciona - por ejemplo "tienes que lanzar una clase concreta y te aparecerá una ventana de este estilo")**.
-* **origin-widgets** This is the most active branch right now. We are building here the basic structure to get a basic editor running that is able to create an empty data model.
+We add new features to eAdventure using branches, but the most stable code is always under the **master** branch, while the other branches hold code we are currently working on. We organize these branches according to milestones defined in our roadmap.
 
 The Git command to clone the repo is:
 
@@ -10,18 +6,19 @@ The Git command to clone the repo is:
 git clone https://github.com/eucm/ead
 ``
 
-But before you do that, you may want to check that you have all the necessary to run & develop eAdventure. 
+You may want to check that you have all the necessary tools to run & develop eAdventure. 
 ## General Requirements
 Please check you comply with the following requirements before you go on:
-* [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html)
-* Set ANDROID_HOME enviroment pointing to Android SDK
-* Install Andrioid SDK Platform Level 15
+* [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html) installed.
+* [Android SDK](https://developer.android.com/sdk/index.html) installed. 
+    * Additionally, **Andrioid SDK Platform Level 15** installed, since its the platform level used by eAdventure in Android.
+* **ANDROID_HOME** environment variable pointing to Android SDK directory.
 
 ### Specific Ubuntu 13.04 64 bits installation instructions for Android support
-Right now, most of our developers are working on Ubuntu, using different IDEs (some use Eclipse, others use Netbeans and we even have IntelliJ fans :). So, if you work on Ubuntu, it should be easy for you to get all settled with your favourite IDE by following the next instructions:
+Right now, most of our developers are working on Ubuntu, using different IDEs (some use Eclipse, others use Netbeans and we even have IntelliJ fans :)). So, if you work on Ubuntu, it should be easy for you to get all settled with your favourite IDE by following the next instructions:
 * Install [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html)
 * Install JDK >= 6: ``sudo apt-get install openjdk-6-jdk``
-* Install Android SDK:
+* Download and install Android SDK, and set ANDROID_HOME environment variable:
 ```
 cd /opt/
 sudo wget https://dl.google.com/android/android-sdk_r22.3-linux.tgz
@@ -57,19 +54,19 @@ cd /opt/android-sdk
   16- SDK Platform Android 1.6, API 4, revision 3
   17- SDK Platform Android 1.5, API 3, revision 4
   ...
-# Now install minimum compontents: platform-tools, build-tools and required APIs
-./tools/android update sdk -u --filter 1,2,4,8
+# Now install minimum components: platform-tools, build-tools and required APIs (packages 1,2 and 8) 
+echo y | ./tools/android update sdk --filter 1,2,8 --no-ui --force
 ```
 
 ### Windows installation instructions
-We have also developers working on Windows. It should be easy for you to get eadventure running on this OS as well. 
+We have also developers working on Windows. It should be easy for you to get eAdventure running on this OS as well. 
 
-* First, make sure you have a Java Development Toolkit (JDK) installed and properly set up. We recommend using Oracle's, but only version 7. Although we compile to source level 1.6, there's a bug in Oracle's JDK6 that will break the compile process of eAdventure. [Download JDK 7 from here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnes)
+* First, make sure you have a Java Development Toolkit (JDK) installed and properly set up. You can use Oracle's, but only version 7. Although we compile to source level 1.6, there's a bug in Oracle's JDK6 that will break the compile process of eAdventure. [Download JDK 7 from here](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html?ssSourceSiteId=otnes)
 * After installing JDK, make sure you add JDK_PATH\bin to your PATH environmental variable, and that you create an environmental variable called JAVA_HOME that points to the path where you installed JDK.
 * Next, install Apache Maven 3.1.1. You can get it [from here](http://maven.apache.org/download.cgi). Follow the instructions provided there.
 * NOTE: Make sure you have properly set up the "M2_HOME" variable before you go on.
-* Get a Git client to download the code. For example, you could use SourceTree, which you can download for free [clicking here](http://www.sourcetreeapp.com/).
-* Use your client to clone the repo and select the branch you want to checkout (see above for description on branches). You will need to input the next URL: https://github.com/e-ucm/ead.git.
+* Get a **git client** to download the code. For example, you could use [SourceTree](http://www.sourcetreeapp.com/).
+* Use your client to clone the repository. You will need to input the next URL: https://github.com/e-ucm/ead.git.
 * The last thing you need to do is to import the Maven project to your IDE. For example, you can see how to do it for Eclipse here:
 
 ## Setting up the eAdventure Maven project in Eclipse
