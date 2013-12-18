@@ -1,6 +1,6 @@
 # Conventions
 
-## Format and License headers
+## Code format and license headers
 
 All Java files in the code are formatted using a [Eclipse formatter](https://github.com/e-ucm/ead/blob/master/eclipse-formatter.xml) and headed with the [eAdventure license](https://github.com/e-ucm/ead/blob/master/LICENSE.txt). You can forget about it while coding, and when everything is ready, you can execute the following in the project root:
 
