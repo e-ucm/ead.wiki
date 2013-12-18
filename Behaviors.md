@@ -3,11 +3,11 @@ Behaviors relates actor's events (a click, a variable changed, some time passed)
 ```javascript
 ...
 behaviors: [
-    // Behavior #1 
     {
         event: ...,
         action: ...
-    }
+    },
+    ...
 ]
 ...
 ```
