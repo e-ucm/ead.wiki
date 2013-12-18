@@ -20,7 +20,7 @@ public static final String myConstant = "my_constant_value"
 
 ## Loggers
 
-To create log messages, we [use libgdx logging](https://github.com/libgdx/libgdx/wiki/Logging).
+To print log messages, we [use libgdx logging](https://github.com/libgdx/libgdx/wiki/Logging).
 
 ```java
 Gdx.app.log("MyTag", "my informative message");
