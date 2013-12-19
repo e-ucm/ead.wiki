@@ -4,26 +4,26 @@ Behaviors relates actor's events (a click, a variable changed, some time passed)
 ...
 behaviors: [
     {
-        event: ...,
+        trigger: ...,
         action: ...
     },
     ...
 ]
 ...
 ```
-There is an [available list of behaviors in the wiki](https://github.com/e-ucm/ead/wiki/Actions). Regarding the events, in eAdventure, we define the following events:
+There is an [available list of actions in the wiki](https://github.com/e-ucm/ead/wiki/Actions). Regarding the triggers, in eAdventure, we define the following:
 
 ## Touch
 * class: touch
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/touch.json?source=cc)
 
-Represents a touch/click event. Includes: touch down, touch up, mouse moved, scrolled, mouse entered, mouse exited...
+Represents a touch/click event. Includes: press, release, enter and exit.
 
 ## Time
 * class: time
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/time.json?source=cc)
 
-Represents an event that is produced after some time. It's possible to set how many times the event repeats (a number of times or infinite times).
+Represents an event that is triggered after some time. It's possible to set how many times the event repeats (a number of times or infinite times).
 
 ***
 ### Issues: concurrency and sequencing
