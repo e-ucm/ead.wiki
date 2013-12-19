@@ -25,8 +25,18 @@ Represents a touch/click event. Includes: touch down, touch up, mouse moved, scr
 
 Represents an event that is produced after some time. It's possible to set how many times the event repeats (a number of times or infinite times).
 
-### Sequencing
+***
+### Issues: concurrency and sequencing
 
-We will not address "event collisions" until a later stage. Right now, behaviour triggering is imposed by event type (say, clicks are processed before timing by LibGDX). When multiple behaviours can be triggered at the same time, triggering of one event may 
+We will not address "event collisions" until a later stage. Right now, behaviour triggering is imposed by event type (say, clicks are processed before timing by LibGDX). When multiple behaviours can be triggered at the same time, triggering of one event may cause the 'later' event not to be triggered (because its conditions no longer hold, being changed as a consequence of the first event being triggered). 
 
-At a later stage, we might want to implement a mark/sweep kind of event handling, where event trigger evaluation is separate from the actual behaviour taking place. This could be combined with a priority queue.
+Example:
+* When space is typed, if the puzzle is complete, ring a bell and remove the puzzle
+* When space is typed, if the puzzle is complete, blink a light and remove the puzzle
+
+currently, only one of these two actions will be triggered (and it is complicated to tell which one it will be, although for a single game whichever is triggered will be triggered consistently). The indetermination can be solved by changing these rules to 
+* When space is typed, if the puzzle is complete, ring a bell and set "time_to_remove_puzzle" to "true"
+* When space is typed, if the puzzle is complete, blink a light and set "time_to_remove_puzzle" to "true"
+* When "time_to_remove_puzzle" is true, remove the puzzle
+
+At a later stage, we might want to implement a mark/sweep kind of event handling, where event trigger evaluation is separate from the actual behaviour taking place. This would allow the first example to execute exactly the same as the second example.
