@@ -1,6 +1,7 @@
 * [Downloading the code](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
 * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
+     * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
     * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
     * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)
@@ -14,15 +15,19 @@
         * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
-    * Stage
+    * [Files paths and FileResolver](https://github.com/e-ucm/ead/wiki/File-paths)
+    * [Binding Schema elements with Engine elements](https://github.com/e-ucm/ead/wiki/Bindings)
+    * Stage and coordinates system
     * [Scene Manager](https://github.com/e-ucm/ead/wiki/Scene-Manager)
     * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
     * IO
         * File Resolver
     * Assets
-    * Elements
+    * Engine Objects
         * Actors
         * Actions
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
+    * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
 * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
+* [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
