@@ -23,7 +23,7 @@
     * IO
         * File Resolver
     * Assets
-    * Elements
+    * Engine Objects
         * Actors
         * Actions
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
