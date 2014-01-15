@@ -1,4 +1,4 @@
-Behaviors relates actor's events (a click, a variable changed, some time passed) with triggered actions. Each scene element has a list of behaviors, that in JSON is represented like this:
+Behaviors associate actor's events (a click, a variable changed, some time passed) with triggered actions. Each scene element has a list of behaviors, that in JSON is represented like this:
 
 ```javascript
 ...
