@@ -52,4 +52,4 @@ A closed polygon with straight lines. It's represented with a sequence of x and 
 * class: ninepatch
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/ninepatch.json)
 
-A common [nine patch](http://developer.android.com/tools/help/draw9patch.html).
+A common [nine patch](http://developer.android.com/tools/help/draw9patch.html). Nine path has a bounds attribute, to set nine patch limits, an a size, to set the actual width and height of the renderer.
