@@ -1,3 +1,5 @@
+Each scene element has a set of associated behaviors, that define how the scene element behaves (duh) in the scene, including how it reacts to user interaction.
+
 Behaviors associate actor's events (a click, a variable changed, some time passed) with triggered actions. Each scene element has a list of behaviors, that in JSON is represented like this:
 
 ```javascript
