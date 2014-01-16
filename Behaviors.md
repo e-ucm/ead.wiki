@@ -15,6 +15,32 @@ behaviors: [
 ]
 ...
 ```
+Example:
+
+```javascript
+...
+behaviors: [
+{
+    trigger: {
+        class: time,
+        repeat: -1,
+        time: 1
+    },
+    action: {
+        class: transform,
+        relative: true,
+        duration: 0.5,
+        transformation: {
+            rotation: 360,
+            scaleX: 0,
+            scaleY: 0
+        }
+    }
+}
+],
+...
+```
+
 There is an [available list of actions in the wiki](https://github.com/e-ucm/ead/wiki/Actions). 
 
 In eAdventure, we define, by default, the following types of triggers:
