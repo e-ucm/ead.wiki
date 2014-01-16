@@ -45,4 +45,11 @@ A circle, with a radius.
 * class: polygon
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/polygon.json)
 
-A polygon **falta explicar como se representa dentro del polígono líneas y curvas**
+A closed polygon with straight lines. It's represented with a sequence of x and y coordinates. [x0, y0, x1, y1, ... ] 
+
+### NinePatch
+
+* class: ninepatch
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/ninepatch.json)
+
+A common [nine patch](http://developer.android.com/tools/help/draw9patch.html).
