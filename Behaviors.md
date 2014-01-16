@@ -1,6 +1,8 @@
 Each scene element has a set of associated behaviors, that define how the scene element behaves (duh) in the scene, including how it reacts to user interaction.
 
-Behaviors associate actor's events (a click, a variable changed, some time passed) with triggered actions. Each scene element has a list of behaviors, that in JSON is represented like this:
+A trigger is something that can happen to a scene element. _Something_ can be a click, some time passed, a variable changed, etc.
+
+Behaviors associate triggers with actions (when _something_ happens over a scene element, execute this _action_). Each scene element has a list of behaviors. Behaviors are represented like this:
 
 ```javascript
 ...
@@ -13,19 +15,21 @@ behaviors: [
 ]
 ...
 ```
-There is an [available list of actions in the wiki](https://github.com/e-ucm/ead/wiki/Actions). Regarding the triggers, in eAdventure, we define the following:
+There is an [available list of actions in the wiki](https://github.com/e-ucm/ead/wiki/Actions). 
+
+In eAdventure, we define, by default, the following types of triggers:
 
 ## Touch
 * class: touch
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/touch.json?source=cc)
 
-Represents a touch/click event. Includes: press, release, enter and exit.
+Triggered when an user interacts with an scene element using a mouse/touch. The trigger can be configured to listen for **press**, **release**, **enter** or **exit** events.
 
 ## Time
 * class: time
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/time.json?source=cc)
 
-Represents an event that is triggered after some time. It's possible to set how many times the event repeats (a number of times or infinite times).
+Triggered after the configured time passes. It's possible to set how many times the event repeats (a number of times or infinite times).
 
 ***
 ### Issues: concurrency and sequencing
