@@ -26,6 +26,7 @@
     * Engine Objects
         * Actors
         * Actions
+    * [Testing the engine](https://github.com/e-ucm/ead/wiki/Testing-the-engine)
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
     * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
