@@ -25,3 +25,9 @@ Applies a transformation the owner scene element on a given time. This actions c
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/actions/spin.json)
 
 Spins (rotates 360º) a number of times a scene element on a given time.
+
+## Video
+* class: video
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/actions/video.json)
+
+Shows a full screen video.
