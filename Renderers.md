@@ -53,3 +53,10 @@ A closed polygon with straight lines. It's represented with a sequence of x and 
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/ninepatch.json)
 
 A common [nine patch](http://developer.android.com/tools/help/draw9patch.html). Nine path has a bounds attribute, to set nine patch limits, an a size, to set the actual width and height of the renderer.
+
+## Text
+
+* class: text
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/text.json)
+
+A renderer representing a colored text, with a given font.
