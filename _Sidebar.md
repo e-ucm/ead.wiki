@@ -6,6 +6,7 @@
     * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
     * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)
     * Element types
+        * [Games](https://github.com/e-ucm/ead/wiki/Games)
         * [Scenes](https://github.com/e-ucm/ead/wiki/Scenes)
         * [Scene Elements](https://github.com/e-ucm/ead/wiki/Scene-Elements)
         * [Renderers](https://github.com/e-ucm/ead/wiki/Renderers)
