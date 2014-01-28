@@ -38,6 +38,7 @@ Shows a full screen video.
 
 Changes the renderer of the scene element this action is attached to.
 It admits two parameters:
+
 1) setInitialRenderer
    If set to true, this action will restore the initial renderer this element had, even if it was null. In that case, the newRenderer param is omitted.
    The default value is true.
