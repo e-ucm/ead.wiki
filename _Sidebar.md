@@ -12,6 +12,9 @@
         * [Renderers](https://github.com/e-ucm/ead/wiki/Renderers)
         * [Actions](https://github.com/e-ucm/ead/wiki/Actions)
         * [Behaviors](https://github.com/e-ucm/ead/wiki/Behaviors)
+    * Element components
+        * [Variables](https://github.com/e-ucm/ead/wiki/Variables)
+        * [Expressions](https://github.com/e-ucm/ead/wiki/Expressions)
     * [Extending the eAdventure Schema](https://github.com/e-ucm/ead/wiki/Extending-the-eAdventure-Schema)
         * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
