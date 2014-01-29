@@ -1,6 +1,6 @@
 Expressions allow values to be computed from **variables**, **literals** and sub-* expressions.
 
-A sample expression (pseudocode), which could be used to calculate whether level is complete or not:
+A sample expression (pseudocode), which could be used to calculate whether a level is complete or not could be:
 ```
    ( 100 < ( ( levelScore * 10 ) + ( bonusPoints * 2 ) ) )
 ```
