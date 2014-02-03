@@ -31,7 +31,7 @@ sceneElement.setTransformation(t);
 scene.getChildren().add(sceneElement);
 ```
 We can use a template to simplify this process:
-`templates/imageactor.json`:
+`templates/imageactor.json` (@FIXME the templates/imageactor.json has changed!!):
 ```
 {
   transformation:{
