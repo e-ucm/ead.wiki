@@ -2,7 +2,7 @@ Although create an entire eAdventure game with a text editor is possible, we rea
 
 # Reading/Writing schema
 
-[Editor IO](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/core/io/EditorIO.java) offers methods for reading json files and convert theme in Java objects, and it also allows write Java objects into json files.
+[Editor IO](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/core/io/EditorIO.java) (@FIXME BROKEN LINK) offers methods for reading json files and convert theme in Java objects, and it also allows write Java objects into json files.
 
 ```java
 io = new EditorIO();
