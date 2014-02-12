@@ -6,8 +6,8 @@ However, creating tests for a game engine is quite tricky since you actually nee
 
 So, broadly speaking, the first step to creating a test consists of creating an instance of MockGame. This is usually done in a setUp() method tagged with @Before:
 
-`@Before
-   public void setUp() {
+`@Before`
+   `public void setUp() {
         // MockGame is usually defined as an attribute of the test class so it can be reused in different test methods
 	mockGame = new MockGame();
         // Retrieve the GameLoop, which will give you access to the current scene for adding actors, and many other interesting things. GameLoop is also defined most of the times as an attribute of the class.
@@ -19,9 +19,9 @@ Then, create your test methods. A good way to think of a test method is that it 
 Within your test methdos you will have to interlace the code that does the testing with a call to mockGame.act() to force updates in the mock engine. Otherwise any changes you make to the game state with your testing code will have no effect. Towards the end of your method, you will need to make the final assertions that actually check if the results of your operations are those you expected.
 An example:
 
-`@Test
+`@Test`
  public void yourTestMethod(){
-   // Always force a first update on the game to load the first scene
+   `// Always force a first update on the game to load the first scene
    mockGame.act();
   
    // Write your testing code calling mockGame.act() whenever you need the engine to get updated.
