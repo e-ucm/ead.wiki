@@ -7,7 +7,7 @@ However, creating tests for a game engine is quite tricky since you actually nee
 So, broadly speaking, the first step to creating a test consists of creating an instance of MockGame. This is usually done in a setUp() method tagged with @Before:
 
 
-`@Before
+```@Before
 public void setUp() {
      // MockGame is usually defined as an attribute of the test
      // class so it can be reused in different test methods
@@ -17,7 +17,7 @@ public void setUp() {
      // things. GameLoop is also defined most of the times as an 
      // attribute of the class.
      gameLoop = mockGame.getGameLoop();
-}`
+}```
 
 
 Then, create your test methods. A good way to think of a test method is that it should have a very clear objective that is easy to describe. Instead of testing a lof of different scenarios in one test, try to divide them logically in separate methods. To identify that any particular method in your class is a test method, tag it with @Test. All methods tagged with @Test are executed by junit when the whole project gets tested. 
