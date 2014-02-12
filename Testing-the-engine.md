@@ -12,7 +12,7 @@ So, broadly speaking, the first step to creating a test consists of creating an 
 public void setUp() {
      // MockGame is usually defined as an attribute of the test
      // class so it can be reused in different test methods
-     mockGame = new MockGame();`
+     mockGame = new MockGame();
      // Retrieve the GameLoop, which will give you access to the 
      // current scene for adding actors, and many other interesting 
      // things. GameLoop is also defined most of the times as an 
