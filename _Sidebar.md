@@ -10,13 +10,13 @@
         * [Scenes](https://github.com/e-ucm/ead/wiki/Scenes)
         * [Scene Elements](https://github.com/e-ucm/ead/wiki/Scene-Elements)
         * [Renderers](https://github.com/e-ucm/ead/wiki/Renderers)
-        * [Actions](https://github.com/e-ucm/ead/wiki/Actions)
+        * [Effects](https://github.com/e-ucm/ead/wiki/Effects)
         * [Behaviors](https://github.com/e-ucm/ead/wiki/Behaviors)
     * Element components
         * [Variables](https://github.com/e-ucm/ead/wiki/Variables)
         * [Expressions](https://github.com/e-ucm/ead/wiki/Expressions)
     * [Extending the eAdventure Schema](https://github.com/e-ucm/ead/wiki/Extending-the-eAdventure-Schema)
-        * [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
+        * [Creating new effects](https://github.com/e-ucm/ead/wiki/Creating-new-effects)
         * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
     * [Files paths and FileResolver](https://github.com/e-ucm/ead/wiki/File-paths)
@@ -29,7 +29,7 @@
     * Assets
     * Engine Objects
         * Actors
-        * Actions
+        * Effects
     * [Testing the engine](https://github.com/e-ucm/ead/wiki/Testing-the-engine)
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
     * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
