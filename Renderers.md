@@ -78,8 +78,50 @@ This type of renderer has two main attributes:
      "sequence" is just an abstract definition of any function that given a total number of elements and the previous value selected by the function returns the index of the next element. (See [JSON Schema for "sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/sequence.json) for more details). 
  Currently two functions implementing "sequence" are available:
     * **linear**: this is the default sequence set if the attribute is not specified. It just makes nextFrame=currentFrame+1. It also allows specifying what to do once the end of the sequence is reached through a "loop" attribute. If "loop" is set to true, the sequence restarts when the end is reached, if false, the last frame stays still. It is false by default.
-     (See [JSON Schema for "linear sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/linear.json) for more details). 
+     (See [JSON Schema for "linear sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/linearsequence.json) for more details). 
     * **random**: the next frame to render is selected randomly.
-    (See [JSON Schema for "random sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/random.json) for more details). 
+    (See [JSON Schema for "random sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/randomsequence.json) for more details). 
 
 ###Example
+A fully detailed example is included in the TechDemo. See the [Detailed demo of frameanimation](https://github.com/e-ucm/ead/blob/master/engine/desktop/src/test/resources/techdemo/scenes/frameanimationdemoscene.json) for more details.
+
+Here's a simple example of a frameanimation composed by three circles as frames. Each frame is shown 1 second on the screen. The "linear" function is used for sequencing, and the "loop" option is disabled
+
+`renderer: {`
+
+	`class: frameanimation,`
+	`frames: [`
+		`{`
+			`class: frame,`
+			`delegateRenderer: {`
+				  `class: circle,`
+				  `paint: "FF0000;000000",`
+				  `radius: 25`
+			`},`
+			`duration:1`
+		`},`
+		`{`
+			`class: frame,`
+			`delegateRenderer: {`
+				  `class: circle,`
+				  `paint: "00FF00;000000",`
+				  `radius: 25`
+			`},`
+			`duration:1`
+		`},`
+		`{`
+			`class: frame,`
+			`delegateRenderer: {`
+				  `class: circle,`
+				  `paint: "0000FF;000000",`
+				  `radius: 25`
+			`},`
+			`duration:1`
+		`}`
+	`],`
+	`sequence:{`
+		`class: linearsequence,`
+		`loop: false`
+	`}`
+
+`}`
