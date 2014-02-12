@@ -26,9 +26,10 @@ Then, create your test methods. A good way to think of a test method is that it 
 Within your test methdos you will have to interlace the code that does the testing with a call to mockGame.act() to force updates in the mock engine. Otherwise any changes you make to the game state with your testing code will have no effect. Towards the end of your method, you will need to make the final assertions that actually check if the results of your operations are those you expected.
 An example:
 
-`@Test`
+```
+@Test
  public void yourTestMethod(){
-   `// Always force a first update on the game to load the first scene
+   // Always force a first update on the game to load the first scene
    mockGame.act();
   
    // Write your testing code calling mockGame.act() whenever you need the engine to get updated.
@@ -44,7 +45,8 @@ An example:
    assertFalse(condition that should be false);
    assertNull (object that should be null)
    ...
-}`
+}
+```
 
 ### Tips
 1. **EqualsBuilder for testing object equality**.
@@ -53,9 +55,6 @@ While testing it is quite usual to have the need of checking equality of objects
     * **Usage**:
     `EqualsBuilder.reflectionEquals(object1, object2);`
     * **Known issues**: This method does not work well if object1 and object2 are java.util.List. In those cases, you should iterate over the list and use EqualsBuilder on each pair of objects contained in list1 and list2.
-
-
-
 
 
 ### Examples
