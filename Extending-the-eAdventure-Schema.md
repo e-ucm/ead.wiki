@@ -10,11 +10,11 @@ mvn clean generate-sources -Pgenerate-schema -pl :schema
 
 ## Wrapper around some functionality
 
-To exemplify this, we are going to take [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actions/Spin.java?source=cc) action as example.
+To exemplify this, we are going to take [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/effects/Spin.java?source=cc) effect as example.
 
-Spin action is an extension of [Transform](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actions/Transform.java?source=cc).
+Spin effect is an extension of [Transform](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/effects/Transform.java?source=cc).
 
-We need to tell the [EditorConversor](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/core/conversors/EditorConversor.java) how to to transform a spin action into a transform action.
+We need to tell the [EditorConversor](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/core/conversors/EditorConversor.java) how to to transform a spin effect into a transform effect.
 
 ```java
 editorConversor.setConversor(Spin.class, new SpinConversor());
@@ -40,7 +40,7 @@ public class SpinConversor implements Conversor<Spin> {
 
 ## Creating new functionalities
 
-eAdventure Schema can be extended through 2 types of elements: [actions](https://github.com/e-ucm/ead/wiki/Actions) and [renderers](https://github.com/e-ucm/ead/wiki/Actions).
+Currently, there are two easy ways of extending the eAdventure Schema: adding new [effects](https://github.com/e-ucm/ead/wiki/Effects) and new [renderers](https://github.com/e-ucm/ead/wiki/Renderers).
 
 All extensions are defined by two parts:
 * **The schema part** (and the Java class auto-generated associated), defining all the attributes for the extension
@@ -48,5 +48,5 @@ All extensions are defined by two parts:
 
 For example, for Image renderer, we have the [Image JSON schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/image.json?source=cc) (and the [Image Java Class](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/renderers/Image.java?source=cc)) and the [Image Renderer](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/core/renderers/ImageRenderer.java?source=cc) in the engine.
 
-* [Creating new actions](https://github.com/e-ucm/ead/wiki/Creating-new-actions)
+* [Creating new effects](https://github.com/e-ucm/ead/wiki/Creating-new-effects)
 * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
