@@ -2,14 +2,14 @@ Each scene element has a set of associated behaviors, that define how the scene 
 
 A trigger is something that can happen to a scene element. _Something_ can be a click, some time passed, a variable changed, etc.
 
-Behaviors associate triggers with actions (when _something_ happens over a scene element, execute this _action_). Each scene element has a list of behaviors. Behaviors are represented like this:
+Behaviors associate triggers with effects (when _something_ happens over a scene element, execute this _effect_). Each scene element has a list of behaviors. Behaviors are represented like this:
 
 ```javascript
 ...
 behaviors: [
     {
         trigger: ...,
-        action: ...
+        effect: ...
     },
     ...
 ]
@@ -26,7 +26,7 @@ behaviors: [
         repeat: -1,
         time: 1
     },
-    action: {
+    effect: {
         class: transform,
         relative: true,
         duration: 0.5,
@@ -41,7 +41,7 @@ behaviors: [
 ...
 ```
 
-There is an [available list of actions in the wiki](https://github.com/e-ucm/ead/wiki/Actions). 
+There is [list of available effects in the wiki](https://github.com/e-ucm/ead/wiki/Effects). 
 
 In eAdventure, we define, by default, the following types of triggers:
 
@@ -60,13 +60,13 @@ Triggered after the configured time passes. It's possible to set how many times 
 ***
 ### Issues: concurrency and sequencing
 
-We will not address "event collisions" until a later stage. Right now, behaviour triggering is imposed by event type (say, clicks are processed before timing by LibGDX). When multiple behaviours can be triggered at the same time, triggering of one event may cause the 'later' event not to be triggered (because its conditions no longer hold, being changed as a consequence of the first event being triggered). 
+We have not addressed "event collisions" yet. Right now, behaviour triggering is imposed by event type (say, clicks are processed before timing by LibGDX). When multiple behaviours can be triggered at the same time, triggering of one event may cause the 'later' event not to be triggered (because its conditions no longer hold, being changed as a consequence of the first event being triggered). 
 
 Example:
 * When space is typed, if the puzzle is complete, ring a bell and remove the puzzle
 * When space is typed, if the puzzle is complete, blink a light and remove the puzzle
 
-currently, only one of these two actions will be triggered (and it is complicated to tell which one it will be, although for a single game whichever is triggered will be triggered consistently). The indetermination can be solved by changing these rules to 
+currently, only one of these two effects will be triggered (and it is complicated to tell which one it will be, although for a single game whichever is triggered will be triggered consistently). The indetermination can be solved by changing these rules to 
 * When space is typed, if the puzzle is complete, ring a bell and set "time_to_remove_puzzle" to "true"
 * When space is typed, if the puzzle is complete, blink a light and set "time_to_remove_puzzle" to "true"
 * When "time_to_remove_puzzle" is true, remove the puzzle
