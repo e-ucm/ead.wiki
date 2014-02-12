@@ -87,41 +87,41 @@ A fully detailed example is included in the TechDemo. See the [Detailed demo of 
 
 Here's a simple example of a frameanimation composed by three circles as frames. Each frame is shown 1 second on the screen. The "linear" function is used for sequencing, and the "loop" option is disabled
 
-`renderer: {`
+`renderer: {
 
-	`class: frameanimation,`
-	`frames: [`
-		`{`
-			`class: frame,`
-			`delegateRenderer: {`
-				  `class: circle,`
-				  `paint: "FF0000;000000",`
-				  `radius: 25`
-			`},`
-			`duration:1`
-		`},`
-		`{`
-			`class: frame,`
-			`delegateRenderer: {`
-				  `class: circle,`
-				  `paint: "00FF00;000000",`
-				  `radius: 25`
-			`},`
-			`duration:1`
-		`},`
-		`{`
-			`class: frame,`
-			`delegateRenderer: {`
-				  `class: circle,`
-				  `paint: "0000FF;000000",`
-				  `radius: 25`
-			`},`
-			`duration:1`
-		`}`
-	`],`
-	`sequence:{`
-		`class: linearsequence,`
-		`loop: false`
-	`}`
+	class: frameanimation,
+	frames: [
+		{
+			class: frame,
+			delegateRenderer: {
+				  class: circle,
+				  paint: "FF0000;000000",
+				  radius: 25
+			},
+			duration:1
+		},
+		{
+			class: frame,
+			delegateRenderer: {
+				  class: circle,
+				  paint: "00FF00;000000",
+				  radius: 25
+			},
+			duration:1
+		},
+		{
+			class: frame,
+			delegateRenderer: {
+				  class: circle,
+				  paint: "0000FF;000000",
+				  radius: 25
+			},
+			duration:1
+		}
+	],
+	sequence:{
+		class: linearsequence,
+		loop: false
+	}
 
-`}`
+}`
