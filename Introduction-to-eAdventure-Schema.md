@@ -3,7 +3,7 @@ eAdventure games are defined using several types of elements. Essentially, an eA
 
 Each scene is compound of [scene elements](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/SceneElement.java?source=cc). These are the game objects present in the scene. A scene element can be a background, a character, an item, etc. Scene elements have an initial 2D [transformation](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/components/Transformation.java?source=cc) that sets its position, scale, rotation and color in the scene. 
 
-The scene element's representation in the scene (an image, an animation...) is set through its [renderer](https://github.com/e-ucm/ead/wiki/_new?wiki[name]=Renderers).
+The scene element's representation in the scene (an image, an animation...) is set through its [renderer](https://github.com/e-ucm/ead/wiki/Renderers).
 
 Scene elements also contain a list of [effects](https://github.com/e-ucm/ead/wiki/Effects). These represent the effects we want to perform over the scene element or over the game state once the parent scene of the scene element is loaded. For example, if we add a [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/effects/Spin.java?source=cc) effect to a scene element, the game object will make a spin when the scene begins.
 
