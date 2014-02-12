@@ -73,18 +73,16 @@ public class ConsoleLogEngineObject extends EffectEngineObject<ConsoleLog> {
 
 Finally, we need to tell the engine that there's a relation between `ConsoleLog` and `ConsoleLogEngineObject`. We do that by modifying [binds.json](https://github.com/e-ucm/ead/blob/master/assets/binds.json?source=cc).
 
-`ConsoleLog` follows the eAdventure naming convention for effects. That means, the schema object with name XXX is defined in package es.eucm.ead.schema.effects and its respective engine object XXXEngineObject is in es.eucm.ead.engine.effects. For that reason, we just need to add a single line to bindings.json, and the engine will be smart enough to do the rest:
+`ConsoleLog` follows the eAdventure naming convention for effects. That means, the schema object with name XXX is defined in package es.eucm.ead.schema.effects and its respective engine object XXXEngineObject is in es.eucm.ead.engine.effects. For that reason, we just need to add a single line below `[es.eucm.ead.schema.effects, es.eucm.ead.engine.effects]` in bindings.json, and the engine will be smart enough to do the rest:
 
 ```
     ...
     [es.eucm.ead.schema.effects, es.eucm.ead.engine.effects],
-    [Transform],
-    [GoScene],
-    [Video],
-    [GoSubgame],
-    [EndGame],
-    [ChangeRenderer],
+    ...
     [ApplyEffectToTags],
+    **[ConsoleLog],**
 ```
+When the convention name above described is not followed it is necessary to use add a second parameter to the new binding definition. For example, if we refactor ConsoleLogEngineObject and rename it to ConsoleLogEO, then the binding should look like this:
+    `[ConsoleLog, ConsoleLogEO]`,
 
 This bind also sets automatically the alias of class `ConsoleLog` to `consolelog`, used in the `class` attribute in the json definition. This attribute is necessary while reading the json.
