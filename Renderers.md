@@ -88,7 +88,6 @@ A fully detailed example is included in the TechDemo. See the [Detailed demo of 
 Here's a simple example of a frameanimation composed by three circles as frames. Each frame is shown 1 second on the screen. The "linear" function is used for sequencing, and the "loop" option is disabled
 
 `renderer: {
-
 	class: frameanimation,
 	frames: [
 		{
@@ -123,5 +122,4 @@ Here's a simple example of a frameanimation composed by three circles as frames.
 		class: linearsequence,
 		loop: false
 	}
-
 }`
