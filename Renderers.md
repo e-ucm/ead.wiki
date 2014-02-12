@@ -89,7 +89,7 @@ Here's a simple example of a frameanimation composed by three circles as frames.
 
 `renderer: {`
 
-	`class: frameanimation,
+	class: frameanimation,
 	frames: [
 		{
 			class: frame,
@@ -122,6 +122,6 @@ Here's a simple example of a frameanimation composed by three circles as frames.
 	sequence:{
 		class: linearsequence,
 		loop: false
-	}`
+	}
 
 `}`
