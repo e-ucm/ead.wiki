@@ -60,3 +60,26 @@ A common [nine patch](http://developer.android.com/tools/help/draw9patch.html). 
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/text.json)
 
 A renderer representing a colored text, with a given font.
+
+## Frame Animation
+
+* class: frameanimation
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/frameanimation/frameanimation.json)
+
+* **Description**: This renderer is intended for displaying animated characters. The renderer is composed of a set of "renderer wrappers", called "frames", which are drawn following a determined sequence. Each frame of a frame animation can be of any type of renderer, including frame animation, which allows for incremental composition of animations through aggregation. 
+
+### Attributes of a frame animation renderer
+This type of renderer has two main attributes:
+* **frames**: an array of objects of type "timed". "Timed" just serves as an abstract definition of what a frame is: a wrapper for any renderer whose display onto the screen is limited in time. The object class "frame" provides a simple implementation of the "timed" abstract type. For more details about "timed" and "frame", see their respective JSON definitions:
+     * [JSON Schema for "timed"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/frameanimation/timed.json)
+     * [JSON Schema for "frame"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/frameanimation/frame.json)
+
+* **sequence**: a function that determines the order for painting the frames. This attribute is optional. 
+     "sequence" is just an abstract definition of any function that given a total number of elements and the previous value selected by the function returns the index of the next element. (See [JSON Schema for "sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/sequence.json) for more details). 
+ Currently two functions implementing "sequence" are available:
+    * **linear**: this is the default sequence set if the attribute is not specified. It just makes nextFrame=currentFrame+1. It also allows specifying what to do once the end of the sequence is reached through a "loop" attribute. If "loop" is set to true, the sequence restarts when the end is reached, if false, the last frame stays still. It is false by default.
+     (See [JSON Schema for "linear sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/linear.json) for more details). 
+    * **random**: the next frame to render is selected randomly.
+    (See [JSON Schema for "random sequence"](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/random.json) for more details). 
+
+###Example
