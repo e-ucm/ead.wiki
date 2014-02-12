@@ -80,7 +80,7 @@ Finally, we need to tell the engine that there's a relation between `ConsoleLog`
     [es.eucm.ead.schema.effects, es.eucm.ead.engine.effects],
     ...
     [ApplyEffectToTags],
-    **[ConsoleLog],**
+    [ConsoleLog],
 ```
 When the convention name above described is not followed it is necessary to use add a second parameter to the new binding definition. For example, if we refactor ConsoleLogEngineObject and rename it to ConsoleLogEO, then the binding should look like this:
     `[ConsoleLog, ConsoleLogEO]`,
