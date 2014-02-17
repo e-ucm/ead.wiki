@@ -32,7 +32,8 @@
         * Effects
     * [Testing the engine](https://github.com/e-ucm/ead/wiki/Testing-the-engine)
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
-    * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
+    * [Actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
+    * [Commands](https://github.com/e-ucm/ead/wiki/Commands)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
 * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
 * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
