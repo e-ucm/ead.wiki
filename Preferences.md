@@ -1,0 +1,3 @@
+[Preferences](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Preferences.java) store global values used by the editor in all game projects. Values as language, recent projects, window dimensions...
+
+Preferences changes can be listened by anyone interested, using the method [Preferences#addPreferenceListener(String,PreferenceListener)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Preferences.java). Most of all preferences name keys are static fields in Preferences.
