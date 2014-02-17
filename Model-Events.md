@@ -1,0 +1,3 @@
+All changes performed over the model through [commands](https://github.com/e-ucm/ead/wiki/Commands) produces a [Model Event](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/model/events/ModelEvent.java). You can see the type of events commands can produce in the [model event package](https://github.com/e-ucm/ead/tree/master/editor/core/src/main/java/es/eucm/ead/editor/model/events). 
+
+Views can listen to these events, registering themselves through different [Model methods](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/model/Model.java).
