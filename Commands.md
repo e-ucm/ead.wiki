@@ -8,5 +8,5 @@ All commands must be execute through [Controller#command(Command)](https://githu
 
 Commands produce [Model Events](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/model/events/ModelEvent.java) that can be listened by views.
 
-[More info about model events](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/model/events/ModelEvent.java)
+[More info about model events](https://github.com/e-ucm/ead/wiki/Model-Events)
 
