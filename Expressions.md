@@ -24,7 +24,7 @@ Variables carry a `$` before the name of the variable. Therefore, `$a` is a vari
 ### Using expressions 
 
 To build an expression **from a string representation** (via parsing), use:
-```
+```java
    OperatorFactory of = new OperatorFactory();
    Expression expression = null;
    try {
@@ -36,7 +36,7 @@ To build an expression **from a string representation** (via parsing), use:
 ```
 
 To build the same expression **programmatically**, use:
-```
+```java
    OperatorFactory of = new OperatorFactory();
    Operation mul1 = of.createOperation("*");
    mul1.getChildren().add(new VariableRef("levelScore"));
@@ -54,14 +54,14 @@ To build the same expression **programmatically**, use:
 ```
 
 To get a string representation from an expression, use:
-```
+```java
    String s = expression.toString();
 ```
 
 #### Evaluation & exceptions
 
 You can evaluate an expression for a given VarsContext by using:
-```
+```java
    Object o = null;
    try {
        o = expression.evaluate(varsContext);
@@ -73,7 +73,7 @@ You can evaluate an expression for a given VarsContext by using:
 
 ### Adding new operations
 
-To add a new operation, have a look at [the opeartors package](https://github.com/e-ucm/ead/tree/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators). You will need to write a new class in that package that extends [Operation](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java), and register this new class (to make it available for use during parsing and programmatic expression construction) in the [OperatorFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java).
+To add a new operation, have a look at [the operators package](https://github.com/e-ucm/ead/tree/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators). You will need to write a new class in that package that extends [Operation](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java), and register this new class (to make it available for use during parsing and programmatic expression construction) in the [OperatorFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java).
 
 
 
