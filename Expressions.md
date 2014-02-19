@@ -8,7 +8,7 @@ Expressions allow values to be computed during game-play.
 
 Example: calculating the value of a "gold" variable + 1
 ```
-  " ( + gold i1 )"
+  " ( + $gold i1 )"
 ```
 
 ## Expressions in the code
