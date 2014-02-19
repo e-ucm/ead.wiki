@@ -28,9 +28,10 @@ To build an expression **from a string representation** (via parsing), use:
    OperatorFactory of = new OperatorFactory();
    Expression expression = null;
    try {
-       expression = Parser.parse("( lt i100 ( + ( * $levelScore i10 ) ( * $bonusPoints i2 ) ) )", of);
+       expression = Parser.parse(
+          "( lt i100 ( + ( * $levelScore i10 ) ( * $bonusPoints i2 ) ) )", of);
    } catch (IllegalArgumentException iae) {
-       // if the iae is thrown, the expression was syntactically not valid; the iae shows why
+       // if the iae is thrown, the expression was syntactically not valid
    } 
 ```
 
@@ -65,7 +66,8 @@ You can evaluate an expression for a given VarsContext by using:
    try {
        o = expression.evaluate(varsContext);
    } catch (ExpressionEvaluationException eee) {
-       // error during evaluation; this includes arithmetic errors, unresolved vars, and type errors
+       // any type of error during evaluation; 
+       // this includes arithmetic errors, unresolved vars, and type errors
    }
 ```
 
