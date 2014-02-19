@@ -1,4 +1,19 @@
-Expressions allow values to be computed from **variables**, **literals** and **operations** (= sub-expressions).
+Expressions allow values to be computed during game-play.
+
+## Expressions in the schema
+
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/expression.json)
+
+(that is: from the point of view of JSON, expressions are simple strings. This makes them more compact and offloads all their internal complexity to the parsing implementation, avoiding many intermediate serialization objects.)
+
+Example: calculating the value of a "gold" variable + 1
+```
+  " ( + gold i1 )"
+```
+
+## Expressions in the code
+
+Expressions are built from from **variables**, **literals** and **operations** (= sub-expressions). Each of these abstractions can be found in their respective classes: [Expression](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Expression.java), [VariableRef](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/VariableRef.java), [Literal](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Literal.java) and [Operation](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java).
 
 A sample expression (pseudocode), which could be used to calculate whether a level is complete or not could be:
 ```
