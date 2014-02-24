@@ -1,4 +1,4 @@
-Factory converts schema objects into engine objects.
+Among other attributions, Assets converts schema objects into engine objects.
 
 Relation between schema objects and engine objects are defined into config file `bindings.json`, which have the following format:
 
