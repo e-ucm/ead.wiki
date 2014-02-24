@@ -23,10 +23,9 @@
     * [Binding Schema elements with Engine elements](https://github.com/e-ucm/ead/wiki/Bindings)
     * Stage and coordinates system
     * [Game loop and scene management](https://github.com/e-ucm/ead/wiki/Game-loop-and-scene-management)
-    * [Factory: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Factory)
     * IO
         * File Resolver
-    * Assets
+    * [Assets: Converting schema objects to engine objects](https://github.com/e-ucm/ead/wiki/Assets)
     * Engine Objects
         * Actors
         * Effects
