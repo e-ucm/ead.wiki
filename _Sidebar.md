@@ -39,3 +39,4 @@
 * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
 * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
 * [Sending Data](https://github.com/e-ucm/ead/wiki/Sending-data)
+* [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
