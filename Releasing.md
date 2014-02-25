@@ -21,22 +21,46 @@ Once installed the structure of the exploded artifact is as follows:
 * libs/ : This folder contains the jar files that comprises the eAd platform.
 * *launcher* : Platform specific launchers.
 
-#### Multiplatform
+#### Multiplatform (Portable)
 
-The multiplatform artifact is a .zip / tar.gz  that includes the folders plus generic terminal launchers:
-* *eadventure-editor.bat* :
-* *eadventure-editor.sh* :
-* *eadventure-editor.app* : 
+The aim of this release artifact is to simplify the installation process or to avoid the need to have administrative privileges to run the platform.
+
+The multiplatform artifact is a .zip / tar.gz folder described above plus these generic terminal launchers:
+* *eadventure-editor.bat* : Launcher for windows
+* *eadventure-editor.sh* : Launcher for Linux
+* *eadventure-editor.command* : Launcher for Mac OSX
+
+Using this release artifact, the working directory (where all application settings are stored) is the very same folder where the .zip / .tar.gz is uncompressed.
 
 #### Windows
 
-#### Mac OSX
+The aim of this release artifact is to provide a more windows-friendly experience to the final user.
+
+The windows artifact is an .exe file installer that helps the user to install the application. In addition to the common folders described above, the installer provides a native (.exe) launcher that is also branded.
+
+All the user specific settings will be store taking into account [MSDN recomendations](http://stackoverflow.com/questions/1556082/as-a-developer-how-should-i-use-the-special-folders-in-windows-vista-and-windo/1556155#1556155), and project folders will be stored in a *My Documents\eAdventure Projects* folder.
+
+#### MacOSX
+
+The aim of this release artifact is to provide a more osx-friendly experience to the final user.
+
+The MacOSX artifact is an .app file installer that helps the user to install the application. In addition to the common folders described above, the installer provides a native launcher that is also branded.
+
+All user specific settings will be stored taking into account [Apple Recomendations](https://developer.apple.com/library/mac/documentation/FileManagement/Conceptual/FileSystemProgrammingGuide/FileSystemOverview/FileSystemOverview.html#//apple_ref/doc/uid/TP40010672-CH2-SW1).
 
 #### Linux
 
+The aim of this release artifact is to provide a more linux-friendly experience to the final user.
+
+The linux artifact is an .sh file installer that helps the user to install the application into the /opt folder.
+
+We are also developing a debian package (targeted for Ubuntu) that will be available through a Launchpad PPA repository to facilitate the installation and update. We are also exploring the possibility of using [OpenSUSE Build Service](http://en.opensuse.org/Portal:Build_Service) to generate packages for other platforms as well.
+
 ### Android
 
-### HTML5
+This artifact will include a restricted version of the editor (may include less features than the desktop editor), that is aimed to be use to create mockups or to sketches games, that later on can tweaked and improved in the desktop version.
+
+The android artifact will be an .apk file that will downloadable from to install manually and, if possible, it will be available through Google Play.
 
 ## Games
 
