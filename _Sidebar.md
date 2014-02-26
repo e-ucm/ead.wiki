@@ -1,5 +1,5 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
-* [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
+* [Contributing Guidelines](https://github.com/e-ucm/ead/wiki/Contributing-Guidelines)
 * Build Process
     * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)

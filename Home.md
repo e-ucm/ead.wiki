@@ -1,5 +1,5 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
-* [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
+* [Contributing Guidelines](https://github.com/e-ucm/ead/wiki/Contributing-Guidelines)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
      * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
 * Build Process
