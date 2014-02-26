@@ -11,7 +11,7 @@ You may want to check that you have all the necessary tools to run & develop eAd
 Please check you comply with the following requirements before you go on:
 * [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html) installed.
 * [Android SDK](https://developer.android.com/sdk/index.html) installed. 
-    * Additionally, **Andrioid SDK Platform Level 15** installed, since its the platform level used by eAdventure in Android.
+    * Additionally, **Andrioid SDK Platform Levels 10 and 15** need to be installed, since its the platform level used by eAdventure in Android for the engine and the editor respectively.
 * **ANDROID_HOME** environment variable pointing to Android SDK directory.
 
 ### Specific Ubuntu 13.04 64 bits installation instructions for Android support
