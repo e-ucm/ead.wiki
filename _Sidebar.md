@@ -1,4 +1,4 @@
-* [Downloading the code](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
+* [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Downloading-the-code)
 * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
      * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
