@@ -2,6 +2,9 @@
 * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
      * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
+* Build Process
+    * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
+    * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
     * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
     * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)
@@ -31,7 +34,5 @@
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
     * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
-* [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
-* [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
 * [Sending Data](https://github.com/e-ucm/ead/wiki/Sending-data)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)

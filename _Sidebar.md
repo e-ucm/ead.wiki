@@ -1,5 +1,8 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
 * [Contributing](https://github.com/e-ucm/ead/wiki/Contributing)
+* Build Process
+    * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
+    * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
      * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
@@ -36,7 +39,5 @@
     * [Model Events](https://github.com/e-ucm/ead/wiki/Model-Events)
     * [Preferences](https://github.com/e-ucm/ead/wiki/Preferences)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
-* [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
-* [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
 * [Sending Data](https://github.com/e-ucm/ead/wiki/Sending-data)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
