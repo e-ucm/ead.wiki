@@ -9,6 +9,8 @@ git clone https://github.com/eucm/ead
 You may want to check that you have all the necessary tools to run & develop eAdventure. 
 ## General Requirements
 Please check you comply with the following requirements before you go on:
+* Java 7. For most of the modules (only android modules are the exception) the default Java version is Java 7 due to is the only current supported version. Android project still require Java 6.
+    * Although it is possible to use and Oracle JDK (Windows, MacOSX) or a OpenJDK (Linux), we are going to distribute the platform with a specific JRE (to minimize the installation and dependencies issues) with the general available download. We are using the Java [JarWrapper](https://github.com/anserran/JarWrapper) tool that suggest to use the [Alexko OpenJDK unofficial builds](https://github.com/alexkasko/openjdk-unofficial-builds). From now on (2014/02/25) the default version for eAdventure development is **[openjdk7-u45-b31](https://github.com/alexkasko/openjdk-unofficial-builds#openjdk-7-update-45-build-31-icedtea-243)**
 * [Maven 3.1.1](http://maven.apache.org/docs/3.1.1/release-notes.html) installed.
 * [Android SDK](https://developer.android.com/sdk/index.html) installed. 
     * Additionally, **Andrioid SDK Platform Levels 10 and 15** need to be installed, since its the platform level used by eAdventure in Android for the engine and the editor respectively.
