@@ -1,5 +1,5 @@
 Cryptic (initial) instructions to create a maven friendly vlc based distribution to be embedded as part of the eAdventure platform.
-
+```
 http://get.videolan.org:81/vlc/2.0.8/win32/vlc-2.0.8-win32.zip
 
 unzip vlc-2.0.8-win32.zip
@@ -42,3 +42,4 @@ dpkg -x vlc-data_2.0.8-0ubuntu0.12.04.1_all.deb vlc-2.0.8-linux-i386
 
 zip vlc-2.0.8-linux-i386.zip -r vlc-2.0.8-linux-i386
 zip vlc-2.0.8-linux-amd64.zip -r vlc-2.0.8-linux-amd64
+```
