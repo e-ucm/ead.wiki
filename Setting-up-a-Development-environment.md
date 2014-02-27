@@ -69,7 +69,7 @@ We have also developers working on Windows. It should be easy for you to get eAd
 * NOTE: Make sure you have properly set up the "M2_HOME" variable before you go on.
 * Get a **git client** to download the code. For example, you could use [SourceTree](http://www.sourcetreeapp.com/).
 * Use your client to clone the repository. You will need to input the next URL: https://github.com/e-ucm/ead.git.
-* The last thing you need to do is to import the Maven project to your IDE. For example, you can see how to do it for Eclipse here:
+* The last thing you need to do is to import the Maven project to your IDE. For example, you can see how to do it for Eclipse in the following section.
 
 ## Setting up the eAdventure Maven project in Eclipse
 * First, you need to be sure that you have installed the Maven plugin on your Eclipse. Follow instructions provided [here](http://www.eclipse.org/m2e/download/).
