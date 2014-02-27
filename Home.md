@@ -5,6 +5,7 @@
 * Build Process
     * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
+    * [VLC native libraries](https://github.com/e-ucm/ead/wiki/VLC-native-libraries)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)
     * [Game folder structure](https://github.com/e-ucm/ead/wiki/Game-Folder-Structure)
     * [Generating eAdventure Schema](https://github.com/e-ucm/ead/wiki/Generating-eAdventure-Schema)
