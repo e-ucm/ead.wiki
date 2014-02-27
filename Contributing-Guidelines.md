@@ -28,6 +28,11 @@ Gdx.app.error("MyTag", "my error message", exception);
 Gdx.app.debug("MyTag", "my error message");
 ```
 
+We consider the following logging level definitions:
+* serious stuff that should not be ignored: ```error``` (important file not found, load failed, ...)
+* informative, low-frequency events ("game loaded") that indicate state changes should use ```info```
+* everything else: ```debug```
+
 ### Java Swing code
 
 Although ideally the swing code will be restricted to the minimum, care must be taken to follow the Swing rules, particularly in relation to the [Swing concurrency](http://docs.oracle.com/javase/tutorial/uiswing/concurrency/index.html). As a summary, only few Swing methods can be used outside the Event Dispatcher Thread (EDT) requiring that most of the interaction (even when the UI is created) must be done in the EDT.
