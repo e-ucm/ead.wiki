@@ -32,9 +32,11 @@ The multiplatform artifact is a .zip / tar.gz folder described above plus these 
 
 Using this release artifact, the working directory (where all application settings are stored) is the very same folder where the .zip / .tar.gz is uncompressed.
 
+Usage of .tar.gz allows file permissions to be preserved in Mac and Linux. 
+
 #### Windows
 
-The aim of this release artifact is to provide a more windows-friendly experience to the final user.
+The aim of this release artifact is to provide a windows-friendly experience to the final user.
 
 The windows artifact is an .exe file installer that helps the user to install the application. In addition to the common folders described above, the installer provides a native (.exe) launcher that is also branded.
 
@@ -58,22 +60,26 @@ We are also developing a debian package (targeted for Ubuntu) that will be avail
 
 ### Android
 
-This artifact will include a restricted version of the editor (may include less features than the desktop editor), that is aimed to be use to create mockups or to sketch games, that later on can tweaked and improved in the desktop version.
+This artifact will include a restricted version of the editor (may include less features than the desktop editor), that is aimed towards the creation of mockups that later on can tweaked and improved in the desktop version.
 
-The android artifact will be an .apk file that will downloadable from to install manually and, if possible, it will be available through Google Play.
+The android artifact will be an .apk file that will available through Google Play, and also available for  direct download and manual installation.
 
 ## Games
 
-From the editor will be possible to export the game as an standalone product that will contains all the needed resources to execute the game, in particular:
+The (desktop, fully-featured) editor will be able to export games as standalone products that will contain all the resources needed to be played, including:
 * The eAdventure engine
 * The game definition (JSON files)
 * The graphic assets and multimedia files (.png, .jpg, .webp, .webm)
+* Launch scripts and/or installers
+
+Additionally, fully standalone versions with both
 * JRE
 * VLC libraries
+will be available for generation in select platforms (initially only under Linux).
 
 ### Desktop
 
-Desktop games are intended to be launched as a native application, that is, the eAdventure 1.x support for **Java Applets will be removed** due to the new restrictions and limitations imposed by both the Java Plugin and the OS/browser developers concerning Java Applets.
+Desktop games are intended to be launched as a native application, that is, the eAdventure 1.x support for **Java Applets will be removed** due to the new restrictions and limitations imposed by both the Java Plugin and OS/browser developers concerning Java Applets.
 
 #### Multiplatform (portable)
 
