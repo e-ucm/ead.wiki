@@ -73,9 +73,10 @@ The (desktop, fully-featured) editor will be able to export games as standalone 
 * Launch scripts and/or installers
 
 Additionally, fully standalone versions with both
-* JRE
+* JRE and
 * VLC libraries
-will be available for generation in select platforms (initially only under Linux).
+
+will be available for generation in select platforms (initially only under Linux). This will not be an option for all platforms, as it would require the editor to come bundled with 4 jres+vlc builds (for windows, linux 32 and 64 bit, and macos; each of them totalling > 30Mb; plus the launch4j launchers and binaries).
 
 ### Desktop
 
