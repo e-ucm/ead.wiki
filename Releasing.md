@@ -14,7 +14,7 @@ This artifact includes the authoring platform and the embedded engine that will 
 
 ### Desktop
 
-Desktop distribution includes both the binary version of our platform and *embedded JRE* in order to minimize the dependencies and avoid any inconsistencies between the JRE used during development and the JRE used to run the editor. Note that this embedded JRE is a full JRE and is not related to [Java Embedded JRE](http://www.oracle.com/technetwork/java/embedded/overview/getstarted/index.html).
+Desktop distribution includes both the binary version of our platform and *embedded JRE* and *embedded VLC* in order to minimize the dependencies and avoid any inconsistencies between the JRE/VLC used during development and the JRE used to run the editor. Note that this embedded JRE is a full JRE and is not related to [Java Embedded JRE](http://www.oracle.com/technetwork/java/embedded/overview/getstarted/index.html).
 
 Once installed the structure of the exploded artifact is as follows:
 * jre/ : This folder contains the binary distribution of the OpenJDK for the specific target platform ( Windows 32/64, Linux 32/64, Mac).
@@ -58,13 +58,33 @@ We are also developing a debian package (targeted for Ubuntu) that will be avail
 
 ### Android
 
-This artifact will include a restricted version of the editor (may include less features than the desktop editor), that is aimed to be use to create mockups or to sketches games, that later on can tweaked and improved in the desktop version.
+This artifact will include a restricted version of the editor (may include less features than the desktop editor), that is aimed to be use to create mockups or to sketch games, that later on can tweaked and improved in the desktop version.
 
 The android artifact will be an .apk file that will downloadable from to install manually and, if possible, it will be available through Google Play.
 
 ## Games
 
+From the editor will be possible to export the game as an standalone product that will contains all the needed resources to execute the game, in particular:
+* The eAdventure engine
+* The game definition (JSON files)
+* The graphic assets and multimedia files (.png, .jpg, .webp, .webm)
+* JRE
+* VLC libraries
+
 ### Desktop
+
+Desktop games are intended to be launched as a native application, that is, the eAdventure 1.x support for **Java Applets will be removed** due to the new restrictions and limitations imposed by both the Java Plugin and the OS/browser developers concerning Java Applets.
+
+#### Multiplatform (portable)
+
+Following the same idea of the multiplatform editor, the multiplatform game artifact will be a .zip / .tar.gz file that includes all the required elements to run the game without an installation process.
+
+#### Windows
+
+#### MacOSX
+
+#### Linux
+
 
 ### Android
 
