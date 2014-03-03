@@ -12,10 +12,10 @@ This will automatically format the code and add the license (and will also ensur
 
 ## Defining constants
 
-We define constants as static variables in **lowercase**.
+We define constants as static variables in **uppercase**.
 
 ```java
-public static final String myConstant = "myConstantValue"
+public static final String MY_CONSTANT = "myConstantValue"
 ```
 
 ## Loggers
