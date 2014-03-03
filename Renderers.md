@@ -47,7 +47,7 @@ A circle, with a radius.
 
 A closed polygon with straight lines. It's represented with a sequence of x and y coordinates. [x0, y0, x1, y1, ... ] 
 
-### NinePatch
+## NinePatch
 
 * class: ninepatch
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/ninepatch.json)
@@ -59,7 +59,63 @@ A common [nine patch](http://developer.android.com/tools/help/draw9patch.html). 
 * class: text
 * [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/text.json)
 
-A renderer representing a colored text, with a given font.
+Text renderers include basic support for styling. The style of a text is defined through [Text Style objects](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/textstyle.json). 
+
+Currently, each *text style* can define:
+* [A color](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/color.json)
+* [A font](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/components/uri.json). The uri must point to a [LibGDX's BitmapFont](https://github.com/libgdx/libgdx/wiki/Bitmap-fonts).
+* *Scale*: A number indicating the size of the text. This parameter does not work as a font-size parameter, it just scales the OpenGL matrix to make the text look bigger (pixelation may occur).
+
+The style of a text object can be defined *inside* the object, using the `style` attribute, or linking to an *external text style* defined in a separate file, using the `styleref` attribute. This facilitates defining consistent text styles throughout the game.
+
+### Example 1: Style defined in a separate file
+`{
+    renderer: {
+        class: text,
+        styleref: "textstyles/menutextstyle.json",
+        text: "scenes.menu.title"
+    }
+}`
+
+The file `textstyles/menutextstyle.json` may have the next contents:
+`{
+    color: {
+        r: 1,
+        g: 0,
+        b: 0,
+        a: 1
+    },
+    scale: 1
+}`
+
+### Example 2: Style embedded in text object
+`{
+    renderer: {
+        class: text,
+        style: {
+            color: {
+                r: 0,
+                g: 1,
+                b: 0,
+                a: 1
+            },
+            scale: 1,
+            font: "mybitmapfont.fnt"
+        },
+        text: "scenes.menu.title"
+    }
+}`
+
+### Application of styles
+Several styles may be applicable at the same time for a certain piece of text (for example, if both `style` and `styleref` attributes are defined). The next algorithm determines the style to be applied:
+
+1) If `style` (embedded style) is defined and is a valid [TextStyle object](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/textstyle.json), then `style` is applied. This attribute has the highest priority.
+
+2) If `styleref` (external style) is defined, it points to a file that exists and that defines a valid [TextStyle object](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/textstyle.json), then `styleref` is applied.
+
+3) If neither `style` nor `styleref` are defined or they are invalid, the default text style declared in file `textstyles/defaulttextstyle.json` will be applied, if this file exists and points to a valid text style file.
+
+4) Finally, if through 1-3 the textstyle could not be computed, then a basic white 1.0f text style using the Arial 15-pt font provided by LibGDX will be used. This style has the lowest priority.
 
 ## Frame Animation
 
