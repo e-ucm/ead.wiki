@@ -69,16 +69,18 @@ Currently, each *text style* can define:
 The style of a text object can be defined *inside* the object, using the `style` attribute, or linking to an *external text style* defined in a separate file, using the `styleref` attribute. This facilitates defining consistent text styles throughout the game.
 
 ### Example 1: Style defined in a separate file
-`{
+```javascript
+{
     renderer: {
         class: text,
         styleref: "textstyles/menutextstyle.json",
         text: "scenes.menu.title"
     }
-}`
-
-The file `textstyles/menutextstyle.json` may have the next contents:
-`{
+}
+```
+The file `textstyles/menutextstyle.json` may look like something like this, for example:
+```javascript
+{
     color: {
         r: 1,
         g: 0,
@@ -86,10 +88,12 @@ The file `textstyles/menutextstyle.json` may have the next contents:
         a: 1
     },
     scale: 1
-}`
+}
+```
 
 ### Example 2: Style embedded in text object
-`{
+```javascript
+{
     renderer: {
         class: text,
         style: {
@@ -104,7 +108,8 @@ The file `textstyles/menutextstyle.json` may have the next contents:
         },
         text: "scenes.menu.title"
     }
-}`
+}
+```
 
 ### Application of styles
 Several styles may be applicable at the same time for a certain piece of text (for example, if both `style` and `styleref` attributes are defined). The next algorithm determines the style to be applied:
@@ -143,7 +148,8 @@ A fully detailed example is included in the TechDemo. See the [Detailed demo of 
 
 Here's a simple example of a frameanimation composed by three circles as frames. Each frame is shown 1 second on the screen. The "linear" function is used for sequencing, and the "loop" option is disabled
 
-`renderer: {`
+```javascript
+renderer: {
 
 	class: frameanimation,
 	frames: [
@@ -180,4 +186,5 @@ Here's a simple example of a frameanimation composed by three circles as frames.
 		loop: false
 	}
 
-`}`
+}
+```
