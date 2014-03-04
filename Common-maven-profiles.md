@@ -5,7 +5,7 @@ Some maven commands to perform several tasks in eAdventure:
 **Generate the schema**
 
 ```
-mvn clean generate-sources -Pgenerate-schema
+mvn clean generate-sources java-formatter:format -Pgenerate-schema
 ```
 
 **Generate skins**
