@@ -104,9 +104,9 @@ eAdventure2.0 will produce three types of releases, depending on stability:
   - **nightly**: Nightly releases will be automatically generated everyday and may be unstable and contain errors.
 
 Each of these flavours will have a different update endpoint:
-http://sourceforge.net/projects/e-adventure/files/ead2-stable/update.json/download
-http://sourceforge.net/projects/e-adventure/files/ead2-beta/update.json/download
-http://sourceforge.net/projects/e-adventure/files/ead2-nightly/update.json/download
+  - http://sourceforge.net/projects/e-adventure/files/ead2-stable/update.json/download
+  - http://sourceforge.net/projects/e-adventure/files/ead2-beta/update.json/download
+  - http://sourceforge.net/projects/e-adventure/files/ead2-nightly/update.json/download
 
 ```javascript
 {
