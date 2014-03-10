@@ -98,7 +98,44 @@ Following the same idea of the multiplatform editor, the multiplatform game arti
 ### HTML5
 
 # Release process
+eAdventure2.0 will produce three types of releases, depending on stability: 
+  - **stable**: The latest version that has been officially reviewed and tested.
+  - **beta**: From time to time we will generate new versions that include upcoming features. May not be as stable and error-free as the stable versions.
+  - **nightly**: Nightly releases will be automatically generated everyday and may be unstable and contain errors.
 
+Each of these flavours will have a different update endpoint:
+http://sourceforge.net/projects/e-adventure/files/ead2-stable/update.json/download
+http://sourceforge.net/projects/e-adventure/files/ead2-beta/update.json/download
+http://sourceforge.net/projects/e-adventure/files/ead2-nightly/update.json/download
+
+```javascript
+{
+  version:"2.0.0",
+  platforms:[
+     {
+        os: "win32",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-win32-2.0.0.zip/download"
+     }, 
+     {
+        os: "win64",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-win64-2.0.0.zip/download"
+     },
+     {
+        os: "macosx",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-macosx-2.0.0.zip/download"
+     },
+     {
+        os: "linux-i386",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-linux-i386-2.0.0.zip/download"
+     },
+     {
+        os: "linux-amd64",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-linux-amd64-2.0.0.zip/download"
+     }
+  ]
+}
+```
+As part of the release process
 ## Desktop
 
 ## Android
