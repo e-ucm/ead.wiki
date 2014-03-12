@@ -49,4 +49,4 @@ HTTPS_PROXY=http://my.efw.proxy:8080/
 FTP_PROXY=http://my.efw.proxy:8080/
 NO_PROXY="localhost,127.0.0.1"
 ```
-  - Windows. It is needed to configure the Windows (IE) network settings.
+  - Windows. It is needed to configure the Windows (IE) network settings. Control Panel > Network Settings > Connections > LAN configuration
