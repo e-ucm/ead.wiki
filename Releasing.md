@@ -135,7 +135,11 @@ Each of these flavours will have a different update endpoint:
   ]
 }
 ```
-As part of the release process
+Once the bundles are generated, then they are uploaded to SourceForge, this process is done now using maven but calling an ant task due to the problems related to the maven-deploy-plugin or the maven-wagon-plugin. Here are some links with suggestions to be analyzed:
+  - http://leonard.io/blog/2011/04/configuring-the-maven-site-plugin-to-accept-scp-urls-for-sitedeploy/ 
+  - http://blog.darrenscott.com/2010/08/05/uploading-files-using-scp-and-the-maven-wagon-plugin/ 
+  - http://evgeny-goldin.com/wiki/Copy-maven-plugin
+
 ## Desktop
 
 ## Android
