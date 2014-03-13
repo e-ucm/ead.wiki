@@ -113,6 +113,10 @@ Each of these flavours will have a different update endpoint:
   version:"2.0.0",
   platforms:[
      {
+        os: "multiplatform",
+        url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-multiplatform-2.0.0.zip/download"
+     },
+     {
         os: "win32",
         url: "http://sourceforge.net/projects/e-adventure/files/ead2-stable/ead2-win32-2.0.0.zip/download"
      }, 
