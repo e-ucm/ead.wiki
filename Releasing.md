@@ -135,10 +135,43 @@ Each of these flavours will have a different update endpoint:
   ]
 }
 ```
-Once the bundles are generated, then they are uploaded to SourceForge, this process is done now using maven but calling an ant task due to the problems related to the maven-deploy-plugin or the maven-wagon-plugin. Here are some links with suggestions to be analyzed:
-  - http://leonard.io/blog/2011/04/configuring-the-maven-site-plugin-to-accept-scp-urls-for-sitedeploy/ 
-  - http://blog.darrenscott.com/2010/08/05/uploading-files-using-scp-and-the-maven-wagon-plugin/ 
-  - http://evgeny-goldin.com/wiki/Copy-maven-plugin
+Once all the relase artifacts plus the ```update.json``` are generated, then they are uploaded to SourceForge.
+
+The aim is that all the release process is done through maven in order to facilitate to the developers the creation of a release bundles and to facilitate the use of a CI tool like Jenkins to create nightly releases.
+
+Because of the use of maven, and to avoid to have passwords inside the POM files, the developers need to configure their ```settings.xml``` file to include the following parameters:
+```
+<settings>
+  <servers>
+    <server>
+      <id>sonatype-nexus-snapshots</id>
+      <username>NEXUS_OSS_USER</username>
+      <password>NEXUS_OSS_PASSWORD</password>
+    </server>
+    <server>
+      <id>sonatype-nexus-staging</id>
+      <username>NEXUS_OSS_USER</username>
+      <password>NEXUS_OSS_PASSWORD</password>
+    </server>
+  </servers>
+
+  <profiles>
+    <profile>
+      <id>sf-release</id>
+      <properties>
+        <scp.user>SF_USER</scp.user>
+        <scp.password>SF_PASSWORD</scp.password>
+        <scp.host>frs.sourceforge.net</scp.host>
+      </properties>
+    </profile>
+  </profiles>
+  <activeProfiles>
+    <activeProfile>sf-release</activeProfile>
+  </activeProfiles>
+</settings>
+```
+
+Where NEXUS_OSS_USER, NEXUS_OSS_PASSWORD, SF_USER, SF_PASSWORD need to be replaced with the proper credentials.
 
 ## Desktop
 
