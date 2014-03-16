@@ -103,6 +103,8 @@ eAdventure2.0 will produce three types of releases, depending on stability:
   - **beta**: From time to time we will generate new versions that include upcoming features. May not be as stable and error-free as the stable versions.
   - **nightly**: Nightly releases will be automatically generated everyday and may be unstable and contain errors.
 
+NOTE: On the client side, the release type may accept a fourth value **dev**, which is meant for tagging the application as "unreleased". This value should be used only on developers' working copy to tell the update system it should be disabled. **dev** should never been used into an actual release.
+
 Each of these flavours will have a different update endpoint:
   - http://sourceforge.net/projects/e-adventure/files/ead2-stable/update.json/download
   - http://sourceforge.net/projects/e-adventure/files/ead2-beta/update.json/download
