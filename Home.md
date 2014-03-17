@@ -3,7 +3,7 @@
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
      * [i18n](https://github.com/e-ucm/ead/wiki/i18n)
 * Build Process
-    * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
+    * [Common Maven Recipes](https://github.com/e-ucm/ead/wiki/Common-maven-recipes)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
     * [VLC native libraries](https://github.com/e-ucm/ead/wiki/VLC-native-libraries)
 * [Schema](https://github.com/e-ucm/ead/wiki/Introduction-to-eAdventure-Schema)

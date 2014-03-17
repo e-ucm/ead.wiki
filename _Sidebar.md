@@ -1,7 +1,7 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
 * [Contributing Guidelines](https://github.com/e-ucm/ead/wiki/Contributing-Guidelines)
 * Build Process
-    * [Common Maven Profiles](https://github.com/e-ucm/ead/wiki/Common-Maven-Profiles)
+    * [Common Maven Recipes](https://github.com/e-ucm/ead/wiki/Common-maven-recipes)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
     * [VLC native libraries](https://github.com/e-ucm/ead/wiki/VLC-native-libraries)
 * [Project structure](https://github.com/e-ucm/ead/wiki/Project-structure)
