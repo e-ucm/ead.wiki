@@ -20,3 +20,8 @@ mvn install -pl :build-tools -Pgenerate-skin
 mvn package
 mvn -Pdo-nightly-release deploy
 ```
+Note: the last instruction (deploy) actually uploads the release to sourceforge. Should you just want to generate the release artifact (i.e. application bundle), use this instruction instead:
+```
+mvn -Pdo-nightly-release package
+```
+For more info about the release process, see [Release process](https://github.com/e-ucm/ead/wiki/Releasing)
