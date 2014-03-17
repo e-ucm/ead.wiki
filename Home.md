@@ -35,5 +35,6 @@
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
     * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
+    * [User Interface](https://github.com/e-ucm/ead/wiki/EditorUI)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
