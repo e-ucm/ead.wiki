@@ -6,7 +6,7 @@ This page describes how to interact with the editor from a non-programmer point 
 
 ### Use
 
-Type words into the search field to find all objects that match. Prefix matches are all included: given a query such as "a b", the query will match all objects that have fields that contain words that start with `a` and with `b`.
+Type words into the search field to find all objects that match. Prefix matches are all included: given a query such as `a b`, the query will match all objects that have fields that contain words that start with `a` and with `b`.
 
 ### Programmatic use
 
