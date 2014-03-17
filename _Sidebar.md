@@ -40,5 +40,6 @@
     * [Model Events](https://github.com/e-ucm/ead/wiki/Model-Events)
     * [Preferences](https://github.com/e-ucm/ead/wiki/Preferences)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
+    * [User Interface](https://github.com/e-ucm/ead/wiki/EditorUI)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
