@@ -13,3 +13,10 @@ mvn clean generate-sources java-formatter:format license:format -Pbuild-schema
 ```
 mvn install -pl :build-tools -Pgenerate-skin
 ```
+
+**Generate nightly release**
+
+```
+mvn package
+mvn -Pdo-nightly-release deploy
+```
