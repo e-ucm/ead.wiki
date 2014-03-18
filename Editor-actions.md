@@ -4,6 +4,6 @@ Actions are the only first line of interaction, exposing editor APIs to the GUI 
 
 All actions extend [EditorAction](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/EditorAction.java?source=cc), and must implement `void perform(Object... args);`, which contains the code to execute the action. Each action can accept an undetermined number of arguments.
 
-All actions invocations must be done through the controller, using the method [Controller#action(String, Object...)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java?source=cc#L123), where the first argument is the name of the action and the second is an array with arguments for the action.
+All actions invocations must be done through the controller, using the method [Controller#action(String, Object...)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java?source=cc#L276), where the first argument is the name of the action and the second is an array with arguments for the action.
 
 You can see some examples of editor actions in the [package actions](https://github.com/e-ucm/ead/tree/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions).
