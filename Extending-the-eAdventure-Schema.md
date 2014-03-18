@@ -48,5 +48,7 @@ All extensions are defined by two parts:
 
 For example, for Image renderer, we have the [Image JSON schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/renderers/image.json?source=cc) (and the [Image Java Class](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/renderers/Image.java?source=cc)) and the [Image Renderer](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/core/renderers/ImageRenderer.java?source=cc) in the engine.
 
+NOTE: When defining the schema, bear in mind that the name of the properties cannot contain dashes (-), as these will be removed when the Java class associated is generated.
+
 * [Creating new effects](https://github.com/e-ucm/ead/wiki/Creating-new-effects)
 * [Creating new renderers](https://github.com/e-ucm/ead/wiki/Creating-new-renderers)
