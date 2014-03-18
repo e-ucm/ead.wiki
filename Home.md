@@ -33,7 +33,11 @@
         * Actors
         * Effects
 * [Editor](https://github.com/e-ucm/ead/wiki/eAdventure-Editor)
-    * [Editor actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
+    * [Model API versions](https://github.com/e-ucm/ead/wiki/Model-API-versions)
+    * [Actions](https://github.com/e-ucm/ead/wiki/Editor-actions)
+    * [Commands](https://github.com/e-ucm/ead/wiki/Commands)
+    * [Model Events](https://github.com/e-ucm/ead/wiki/Model-Events)
+    * [Preferences](https://github.com/e-ucm/ead/wiki/Preferences)
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
     * [User Interface](https://github.com/e-ucm/ead/wiki/EditorUI)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
