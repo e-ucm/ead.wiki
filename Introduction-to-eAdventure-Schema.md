@@ -16,7 +16,7 @@ This schema is used to automatically generate all the eAdventure Schema Java cla
 However, the schema can be generated through Maven:
 
 ```
-mvn clean generate-sources -Pgenerate-schema
+mvn clean generate-sources java-formatter:format license:format -Pbuild-schema
 ```
 
 # An example
