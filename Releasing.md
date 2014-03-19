@@ -106,9 +106,9 @@ eAdventure2.0 will produce three types of releases, depending on stability:
 NOTE: On the client side, the release type may accept a fourth value **dev**, which is meant for tagging the application as "unreleased". This value should be used only on developers' working copy to tell the update system it should be disabled. **dev** should never been used into an actual release.
 
 Each of these flavours will have a different update endpoint:
-  - http://sourceforge.net/projects/e-adventure/files/stable/update.json/download
-  - http://sourceforge.net/projects/e-adventure/files/beta/update.json/download
-  - http://sourceforge.net/projects/e-adventure/files/nightly/update.json/download
+  - http://sourceforge.net/projects/e-adventure/files/stable/update-stable.json/download
+  - http://sourceforge.net/projects/e-adventure/files/beta/update-stable.json/download
+  - http://sourceforge.net/projects/e-adventure/files/nightly/update-stable.json/download
 
 ```javascript
 {
