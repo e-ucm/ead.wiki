@@ -1,0 +1,1 @@
+Info about the structure of a game exported with the editor in jar format
