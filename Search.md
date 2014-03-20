@@ -1,12 +1,8 @@
-# Editor User Interface
-
-This page describes how to interact with the editor from a non-programmer point of view, with occasional developer-oriented insights into how this is achieved.
-
-## Search
-
 ### Use
 
 Type words into the search field to find all objects that match. Prefix matches are all included: given a query such as `a b`, the query will match all objects that have fields that contain words that start with `a` and with `b`.
+
+Certain characters are replaced by spaces: everything that is not a letter or a number will be replaced by a space. This is also done during indexing. Therefore, if you index or search for `"images/logo.png"`, you will actually be indexing the string `"images logo png"` (or searching for "images* logo* png*", where the `*` refers to prefix search)
 
 ### Programmatic use
 
