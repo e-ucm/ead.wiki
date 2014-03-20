@@ -19,6 +19,8 @@ Desktop distribution includes both the binary version of our platform and *embed
 Once installed the structure of the exploded artifact is as follows:
 * jre/ : This folder contains the binary distribution of the OpenJDK for the specific target platform ( Windows 32/64, Linux 32/64, Mac).
 * libs/ : This folder contains the jar files that comprises the eAd platform.
+* appdata/: This folder contains internal editor data
+  * release.json: This files contains editor's release information needed for the editor. You can find out more information about the content of this file in the [release.json schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json).
 * *launcher* : Platform specific launchers.
 
 #### Multiplatform (Portable)
@@ -97,15 +99,29 @@ Following the same idea of the multiplatform editor, the multiplatform game arti
 
 ### HTML5
 
-# Release process
-eAdventure2.0 will produce three types of releases, depending on stability: 
+# Editor Release process
+
+The aim is that all the release process is done through maven in order to facilitate to the developers the creation of a release bundles. eAdventure 2.0 will produce three types of releases, depending on stability: 
   - **stable**: The latest version that has been officially reviewed and tested.
   - **beta**: From time to time we will generate new versions that include upcoming features. May not be as stable and error-free as the stable versions.
   - **nightly**: Nightly releases will be automatically generated everyday and may be unstable and contain errors.
 
 NOTE: On the client side, the release type may accept a fourth value **dev**, which is meant for tagging the application as "unreleased". This value should be used only on developers' working copy to tell the update system it should be disabled. **dev** should never been used into an actual release.
 
-Each of these flavours will have a different update endpoint:
+To generate a release it is needed to run maven twice at the project root:
+```
+# This compiles and generate the jar files
+maven clean package 
+# This generates the release artifacts (application bundles) for the different flavors: nightly, beta, stable
+maven -Pdo-flavor-release package
+```
+In addition if it is needed to upload the release artifacts then change the last previous command to:
+```
+# This generates the release artifacts and upload them to SF
+maven -Pdo-flavor-release deploy
+```
+
+To **support automatic updates** each of the release flavors will have a different update endpoint:
   - http://sourceforge.net/projects/e-adventure/files/stable/update.json/download
   - http://sourceforge.net/projects/e-adventure/files/beta/update.json/download
   - http://sourceforge.net/projects/e-adventure/files/nightly/update.json/download
@@ -141,9 +157,7 @@ Each of these flavours will have a different update endpoint:
   ]
 }
 ```
-Once all the relase artifacts plus the ```update.json``` are generated, then they are uploaded to SourceForge.
-
-The aim is that all the release process is done through maven in order to facilitate to the developers the creation of a release bundles and to facilitate the use of a CI tool like Jenkins to create nightly releases.
+Once all the release artifacts plus the ```update.json``` are generated, then they are uploaded to SourceForge.
 
 Because of the use of maven, and to avoid to have passwords inside the POM files, the developers need to configure their ```settings.xml``` file to include the following parameters:
 ```
