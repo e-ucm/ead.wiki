@@ -16,8 +16,13 @@ The rest of the contents are the code for the eAdventure and third party librari
 
 ### Exportation process
 When the game is exported as a JAR game, the flow is as follows:
+
 1. An ExportGame action is created by the UI. (`Controller.action(ExportGame.class);`)
+
 2. The ExportGame action determines the location (i.e.) of the output jar file by asking the user. It also determines the location (i.e. path) of the engine library used for creating the output file. This is a property provided in the [release.json](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json) file. Once both locations are determined, `EditorIO.exportGameAsJar` is invoked.
+
 3. `EditorIO.exportGameAsJar` saves the game model that is open in the editor without removing any additional editor-related information that is not strictly necessary to run the game. This lightens the resulting file a little. The game is saved to a temporal folder.
+
 4. EditorIO copies recursively the images/ folder with the images of the game to the temporal folder. After this step, the temporal folder contains one single assets/ subfolder that contains game.json, scenes/sceneX.json and also images/.
+
 5. EditorIO merges the contents of the temporal folder plus the contents of the engine jar file into the output file.
