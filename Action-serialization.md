@@ -2,6 +2,10 @@ Editor actions (see [this page](https://github.com/e-ucm/ead/wiki/Editor-actions
 
 A serialized action contains the canonical name of the action launched, plus the serialized version of their arguments. There's also an extension of this class, called [TimestampedEditorAction](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/appdata/TimestampedEditorAction.java), that includes a time stamp. This is used for logging actions.
 
+Each time a new action is created by invoking the [Controller#action(String, Object...)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java?source=cc#L303) method, [Actions](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Actions.java) logs the action by pushing a new [TimestampedEditorAction](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/appdata/TimestampedEditorAction.java) into the [stack of serialized actions](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Actions.java#L64), just before the action is actually performed.
+
+Actions also provide [a method](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Actions.java#L172) for retrieving a number of the actions on top of the stack, which is currently used by the [Tracker](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Tracker.java).
+
 ## Example:
 This is an example of how two TimestampedEditorActions [New Game](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/NewGame.java) and [Open Game](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/OpenGame.java) look when they are serialized to json:
 ```javascript
