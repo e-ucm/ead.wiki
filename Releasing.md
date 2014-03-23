@@ -18,9 +18,11 @@ Desktop distribution includes both the binary version of our platform and *embed
 
 Once installed the structure of the exploded artifact is as follows:
 * jre/ : This folder contains the binary distribution of the OpenJDK for the specific target platform ( Windows 32/64, Linux 32/64, Mac).
-* libs/ : This folder contains the jar files that comprises the eAd platform.
+* libs/ : This folder contains the jar files that comprises the eAd platform:
+   * The main jar file for the eAdventure editor application
+   * An additional self-contained jar with dependencies for the engine. This jar file is used by the editor for supporting the exportation of the eAd games as self-contained jars.
 * appdata/: This folder contains internal editor data
-  * release.json: This files contains editor's release information needed for the editor. You can find out more information about the content of this file in the [release.json schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json).
+  * release.json: This file contains editor's release information needed for the editor. You can find out more information about the content of this file in the [release.json schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json).
 * *launcher* : Platform specific launchers.
 
 #### Multiplatform (Portable)
@@ -42,11 +44,11 @@ The aim of this release artifact is to provide a windows-friendly experience to 
 
 The windows artifact is an .exe file installer that helps the user to install the application. In addition to the common folders described above, the installer provides a native (.exe) launcher that is also branded.
 
-All the user specific settings will be store taking into account [MSDN recomendations](http://stackoverflow.com/questions/1556082/as-a-developer-how-should-i-use-the-special-folders-in-windows-vista-and-windo/1556155#1556155), and project folders will be stored in a *My Documents\eAdventure Projects* folder.
+All the user specific settings will be stored taking into account [MSDN recomendations](http://stackoverflow.com/questions/1556082/as-a-developer-how-should-i-use-the-special-folders-in-windows-vista-and-windo/1556155#1556155), and project folders will be stored in a *My Documents\eAdventure Projects* folder.
 
 #### MacOSX
 
-The aim of this release artifact is to provide a more osx-friendly experience to the final user.
+The aim of this release artifact is to provide a more osx-friendly experience to the end user.
 
 The MacOSX artifact is an .app file installer that helps the user to install the application. In addition to the common folders described above, the installer provides a native launcher that is also branded.
 
@@ -86,7 +88,8 @@ Desktop games are intended to be launched as a native application, that is, the 
 
 #### Multiplatform (portable)
 
-Following the same idea of the multiplatform editor, the multiplatform game artifact will be a .zip / .tar.gz file that includes all the required elements to run the game without an installation process.
+A multiplatform version of the games can be exported with the eAdventure game editor. The output is a single JAR file that embeds both the game and the engine libraries. To run this JAR file it is necessary to have a Java JRE installed, although in the future this restriction will be removed by embedding a JRE with the JAR file. 
+For more details about the game exportation process, see [this page](https://github.com/e-ucm/ead/wiki/Exporting-Games).
 
 #### Windows
 
@@ -101,12 +104,10 @@ Following the same idea of the multiplatform editor, the multiplatform game arti
 
 # Editor Release process
 
-The aim is that all the release process is done through maven in order to facilitate to the developers the creation of a release bundles. eAdventure 2.0 will produce three types of releases, depending on stability: 
+The aim is to get the whole release process driven by maven in order to facilitate to the developers the creation of a release bundles. eAdventure 2.0 will produce three types of releases, depending on stability: 
   - **stable**: The latest version that has been officially reviewed and tested.
   - **beta**: From time to time we will generate new versions that include upcoming features. May not be as stable and error-free as the stable versions.
   - **nightly**: Nightly releases will be automatically generated everyday and may be unstable and contain errors.
-
-NOTE: On the client side, the release type may accept a fourth value **dev**, which is meant for tagging the application as "unreleased". This value should be used only on developers' working copy to tell the update system it should be disabled. **dev** should never been used into an actual release.
 
 To generate a release it is needed to run maven twice at the project root:
 ```
@@ -125,6 +126,8 @@ To **support automatic updates** each of the release flavors will have a differe
   - http://sourceforge.net/projects/e-adventure/files/stable/update.json/download
   - http://sourceforge.net/projects/e-adventure/files/beta/update.json/download
   - http://sourceforge.net/projects/e-adventure/files/nightly/update.json/download
+
+The structure of these `update.json` files is defined through this [json schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/update.json). Here's an example:
 
 ```javascript
 {
