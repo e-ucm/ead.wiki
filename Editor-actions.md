@@ -11,19 +11,19 @@ You can see the full lit of actions in the [package actions](https://github.com/
 # Game project properties
 * [Change the title of the game](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeProjectTitle.java)
 
-# Project management (used in mockup)
-* [Delete a project from disk](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/DeleteProject.java)
+# Project management 
+* [Delete a project from disk](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/DeleteProject.java) - used in mockup only
 * [Create a new project](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/NewGame.java)
 * [Load a project from disk](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/OpenGame.java)
-* [Save the project to disk](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/Save.java)
+* [Save the project to disk](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/Save.java). When this action is invoked, all json files are deleted from the game project and they are saved clean afterwards.
 
 # Scenes
-* [Add a new scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/AddScene.java)
-* [Delete a scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/DeleteScene.java)
-* [Set the initial scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeInitialScene.java)
-* [Edit contents of a scene note](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeSceneNote.java)
-* [Rename a scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/RenameScene.java)
-* [Reorder scenes in the list](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ReorderScenes.java)
+* [Add a new scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/AddScene.java). Adds a blank scene to the list and opens it for edition (see [change the scene edited](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/EditScene.java)).
+* [Delete a scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/DeleteScene.java).
+* [Set the initial scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeInitialScene.java). This is the scene the game starts with. On the editor, it is currently marked with an orange "1".
+* [Edit contents of a scene note](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeSceneNote.java). Currently only used in mockup. Edit the contents of the note attached to a scene.
+* [Rename a scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/RenameScene.java). Edits the "name" of a scene, which is not its id, but a simple String the editor uses for a user-friendly presentation. Has no actual effect in the game whatsoever.
+* [Reorder scenes in the list](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ReorderScenes.java). Changes the order in which the scenes are presented in the editor. Has no effect in how scenes actually appear on the game.
 
 # Scene elements
 * [Add a scene element to a scene](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/AddSceneElement.java)
