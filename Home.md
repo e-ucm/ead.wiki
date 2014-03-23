@@ -42,5 +42,6 @@
     * [Search](https://github.com/e-ucm/ead/wiki/Search)
     * [Views and Dialogs](https://github.com/e-ucm/ead/wiki/Views-and-Dialogs)
     * [Bugr - eAdventure bug tracker system](https://github.com/e-ucm/bugr)
+    * [Game exportation](https://github.com/e-ucm/ead/wiki/Exporting-Games)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
