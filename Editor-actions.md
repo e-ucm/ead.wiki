@@ -7,7 +7,8 @@ All actions extend [EditorAction](https://github.com/e-ucm/ead/blob/master/edito
 All actions invocations must be done through the controller, using the method [Controller#action(String, Object...)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java?source=cc#L303), where the first argument is the name of the action and the second is an array with arguments for the action.
 
 Actions can be serialized, and a stack of SerializedActions is kept on memory. See [this article](https://github.com/e-ucm/ead/wiki/Action-serialization) for more details.
-You can see the full lit of actions in the [package actions](https://github.com/e-ucm/ead/tree/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions). However, here you have the list grouped logically:
+
+You can see the full list of actions in the [package actions](https://github.com/e-ucm/ead/tree/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions). However, here you have the list grouped logically:
 
 # Game project properties
 * [Change the title of the game](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/actions/ChangeProjectTitle.java)
