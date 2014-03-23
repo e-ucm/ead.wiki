@@ -6,9 +6,9 @@ A game exported as a JAR file is self-contained. This means it is a single file 
 ### JAR structure
 The jar game produced has the next internal structure:
 * assets/                      A directory containing all json files describing the game and also all the images used in the game.
-        game.json              The main game descriptor, containing information like the initial scene and the dimensions of the game (width and height).
-        scenes/sceneX.json     The scenes subfolder contains all the sceneX.json files describing scenes, where X is the number of the scene starting at 0.
-        images/                Subfolder with all the png, jpeg, etc. images referenced in the scenes.
+       * game.json              The main game descriptor, containing information like the initial scene and the dimensions of the game (width and height).
+       * scenes/sceneX.json     The scenes subfolder contains all the sceneX.json files describing scenes, where X is the number of the scene starting at 0.
+       * images/                Subfolder with all the png, jpeg, etc. images referenced in the scenes.
 
 * META-INF/MANIFEST.MF         File that determines which is the main class responsible for launching the game: es.eucm.ead.engine.EngineJarGame
 
