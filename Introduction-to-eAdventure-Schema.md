@@ -1,17 +1,17 @@
 # Introduction
-eAdventure games are defined using several types of elements. Essentially, an eAdventure game is a set of [scenes](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/Scene.java?source=cc) the player explores.
+eAdventure games are defined using several types of elements. Essentially, an eAdventure game is a set of [scenes](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/actors/scene.json) the player explores.
 
-Each scene is compound of [scene elements](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/actors/SceneElement.java?source=cc). These are the game objects present in the scene. A scene element can be a background, a character, an item, etc. Scene elements have an initial 2D [transformation](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/components/Transformation.java?source=cc) that sets its position, scale, rotation and color in the scene. 
+Each scene is compound of [scene elements](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/actors/sceneelement.json). These are the game objects present in the scene. A scene element can be a background, a character, an item, etc. Scene elements have an initial 2D [transformation](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/components/transformation.json) that sets its position, scale, rotation and color in the scene. 
 
 The scene element's representation in the scene (an image, an animation...) is set through its [renderer](https://github.com/e-ucm/ead/wiki/Renderers).
 
-Scene elements also contain a list of [effects](https://github.com/e-ucm/ead/wiki/Effects). These represent the effects we want to perform over the scene element or over the game state once the parent scene of the scene element is loaded. For example, if we add a [Spin](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/effects/Spin.java?source=cc) effect to a scene element, the game object will make a spin when the scene begins.
+Scene elements also contain a list of [effects](https://github.com/e-ucm/ead/wiki/Effects). These represent the effects we want to perform over the scene element or over the game state once the parent scene of the scene element is loaded. For example, if we add a [Spin](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/effects/spin.json) effect to a scene element, the game object will make a spin when the scene begins.
 
 All scene elements contain a list of [behaviors](https://github.com/e-ucm/ead/wiki/Behaviors), defining which [effects](https://github.com/e-ucm/ead/wiki/Effects) are launched when the scene element receives an input event (touch down, mouse moved...).
 
-The eAdventure JSON schema (see http://json-schema.org/ for more info about the JSON schema initiative) is defined modularly and logically. It is structured in a set of different .json files for each of the components. The root folder for these files is [schema project resources](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources). Any new type of element or any modification of the existing ones must be done there. 
+The eAdventure JSON schema (see http://json-schema.org/ for more info about the JSON schema initiative) is defined modularly and logically. It is structured in a set of different .json files for each of the components. The root folder for these files is [schema project resources](https://github.com/e-ucm/ead/tree/master/build-tools/generators/src/main/resources/schema/engine). Any new type of element or any modification of the existing ones must be done there. 
 
-This schema is used to automatically generate all the eAdventure Schema Java classes (see  [es.eucm.ead.schema package](https://github.com/e-ucm/ead/blob/master/schema/src/main/java/es/eucm/ead/schema/)). As said, these classes are auto generated, and they should never be modified manually (modify the schema instead).
+This schema is used to automatically generate all the eAdventure Schema Java classes (see  [es.eucm.ead.schema package](https://github.com/e-ucm/ead/tree/master/engine/schema/src/main/java/es/eucm/ead/schema)). As said, these classes are auto generated, and they should never be modified manually (modify the schema instead).
 
 However, the schema can be generated through Maven:
 
