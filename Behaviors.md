@@ -47,13 +47,13 @@ In eAdventure, we define, by default, the following types of triggers:
 
 ## Touch
 * class: touch
-* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/touch.json?source=cc)
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/behaviors/touch.json)
 
 Triggered when an user interacts with an scene element using a mouse/touch. The trigger can be configured to listen for **press**, **release**, **enter** or **exit** events.
 
 ## Time
 * class: time
-* [JSON Schema](https://github.com/e-ucm/ead/blob/master/schema/src/main/resources/behaviors/time.json?source=cc)
+* [JSON Schema](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/schema/engine/behaviors/time.json)
 
 Triggered after the configured time passes. It's possible to set how many times the event repeats (a number of times or infinite times).
 
