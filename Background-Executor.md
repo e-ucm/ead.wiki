@@ -1,8 +1,8 @@
-The [Background Executor](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundExecutor.java) can launch [background tasks](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundTask.java) in independent threads.
+All editor logic is run a single thread by default: the **UI thread**. This approach is more than enough for the majority of tasks performed by the editor, not affecting at all to the user experience. However, from time to time, the editor must perform more complicated tasks that can take some time to complete. Launching these actions in the UI thread would cause the UI to freeze until the task ends, affecting the user experience.
 
-These background tasks should be used whenever the editor must perform a long running process, and making this processing in the main thread entails freezing the UI long enough to bother the user.
+The [Background Executor](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundExecutor.java) solves this problem given capabilities to launch [background tasks](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundTask.java) in independent threads.
 
-Launching a background task involves two objects: a [BackgroundTask](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundTask.java), which contains all the processing logic to be execute in an independent thread, and a [BackgroundTaskListener](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundExecutor.java#L141), that process the result of the process **in the UI thread**.
+Launching a background task involves two objects: a [BackgroundTask](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundTask.java), which contains all the processing logic that will be executed in an independent thread, and a [BackgroundTaskListener](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundExecutor.java#L141), that processes the result of the task **in the UI thread**.
 
 ### Example
 
@@ -22,7 +22,8 @@ controller.getBackgroundExecutor().submit(
 			}
 		// Background task listener, waiting for the process to end.
 		// Three methods to listen for the completion percentage, for when the task is done
-		// and for when the task fails, throwing an error
+		// and for when the task fails, throwing an error.
+		// All these methods are executed within the UI thread
 		}, new BackgroundTaskListener<String>() {
 			@Override
 			public void completionPercentage(float percentage) {
