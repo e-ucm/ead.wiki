@@ -43,6 +43,7 @@
     * [Skins](https://github.com/e-ucm/ead/wiki/Skins)
     * [Search](https://github.com/e-ucm/ead/wiki/Search)
     * [Views and Dialogs](https://github.com/e-ucm/ead/wiki/Views-and-Dialogs)
+    * [Background Executor](https://github.com/e-ucm/ead/wiki/Background-Executor)
     * [Tracker](https://github.com/e-ucm/ead/wiki/Tracker)
     * [Bugr - eAdventure bug tracker system](https://github.com/e-ucm/bugr)
     * [Game exportation](https://github.com/e-ucm/ead/wiki/Exporting-Games)
