@@ -1,5 +1,6 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
 * [Contributing Guidelines](https://github.com/e-ucm/ead/wiki/Contributing-Guidelines)
+    * [Name Agreements](https://github.com/e-ucm/ead/wiki/Name-Agreements) (TODO)
 * Build Process
     * [Common Maven Recipes](https://github.com/e-ucm/ead/wiki/Common-maven-recipes)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
