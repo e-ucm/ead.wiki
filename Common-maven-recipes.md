@@ -4,11 +4,25 @@ All the tasks related to the project build are done through one ore several [mav
 
 ### Apply source format conventions and add license headers
 
-As a prior PR you need to format properly the generated code. Just in case you do not have configured your IDE to do it automatically for you, you need to make sure to run:
+As a prior step to create PR you need to format properly the generated code. Just in case you do not have configured your IDE to do it automatically for you, you need to make sure to run:
 ```
-java-formatter:format license:format 
+mvn com.googlecode.maven-java-formatter-plugin:maven-java-formatter-plugin:0.4:format com.mycila:license-maven-plugin:2.0:format
 ```
-This is done automatically as part of the ```maven install``` process.
+This awkward syntax is required due to java-formatter and license plugins are not found, by default, by maven. In order to simplify the run of this plugins manually you should add the following config to your ```settings.xml```:
+```
+<settings>
+  ...
+  <pluginGroups>
+    <pluginGroup>com.googlecode.maven-java-formatter-plugin</pluginGroup>
+    <pluginGroup>com.mycila</pluginGroup>
+  </pluginGroups>
+</setttings>
+```
+Then it is possible to run the previous command just typing:
+```
+mvn java-formatter:format license:format
+```
+Source code formatting and checking license header is done automatically as part of the ```maven install``` process.
 
 ### Generate the Model Classes
 
