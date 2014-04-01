@@ -35,7 +35,7 @@ mvn -Pbuild-schema clean generate-sources java-formatter:format license:format
 ### Generate Editor's Skins
 The editor's skin is composed of several graphics assets. In order to optimize the loading time, a texture atlas is generated running this command:
 ```
-mvn install -pl :build-tools -Pgenerate-skin
+mvn install -pl :build-tools-generators -Pgenerate-skin
 ```
 
 ### Generate nightly releases
