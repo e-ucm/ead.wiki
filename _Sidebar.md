@@ -4,6 +4,7 @@
     * [Name Agreements](https://github.com/e-ucm/ead/wiki/Name-Agreements)
     * [Logging](https://github.com/e-ucm/ead/wiki/Logging)
     * [Javadoc](https://github.com/e-ucm/ead/wiki/Javadoc)
+    * [Tests](https://github.com/e-ucm/ead/wiki/Tests)
 * Build Process
     * [Common Maven Recipes](https://github.com/e-ucm/ead/wiki/Common-maven-recipes)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
