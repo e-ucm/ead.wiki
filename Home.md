@@ -1,6 +1,9 @@
 * [Setting up a Development Environment](https://github.com/e-ucm/ead/wiki/Setting-up-a-Development-environment)
 * [Contributing Guidelines](https://github.com/e-ucm/ead/wiki/Contributing-Guidelines)
-    * [Name Agreements](https://github.com/e-ucm/ead/wiki/Name-Agreements) (TODO)
+    * [Code Style](https://github.com/e-ucm/ead/wiki/Code-Style)
+    * [Name Agreements](https://github.com/e-ucm/ead/wiki/Name-Agreements)
+    * [Logging](https://github.com/e-ucm/ead/wiki/Logging)
+    * [Javadoc](https://github.com/e-ucm/ead/wiki/Javadoc)
 * Build Process
     * [Common Maven Recipes](https://github.com/e-ucm/ead/wiki/Common-maven-recipes)
     * [Android Editor](https://github.com/e-ucm/ead/wiki/Android-editor)
@@ -50,3 +53,5 @@
     * [Game exportation](https://github.com/e-ucm/ead/wiki/Exporting-Games)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
+* Other documentation
+    * [Using Swing](https://github.com/e-ucm/ead/wiki/Using-Swing)
