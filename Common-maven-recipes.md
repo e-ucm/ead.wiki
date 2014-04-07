@@ -41,11 +41,12 @@ mvn install -pl :build-tools-generators -Pgenerate-skin
 ### Generate nightly releases
 
 ```
-mvn package
+mvn clean package
 mvn -Pdo-nightly-release deploy
 ```
 Note: the last instruction (deploy) actually uploads the release to sourceforge. Should you just want to generate the release artifact (i.e. application bundle), use this instruction instead:
 ```
+mvn clean package
 mvn -Pdo-nightly-release package
 ```
 For more info about the release process, see [Release process](https://github.com/e-ucm/ead/wiki/Releasing)
@@ -55,4 +56,12 @@ For more info about the release process, see [Release process](https://github.co
 To generate android APKs as part of the build process during development, it is needed to use the **android-build** profile, so to launch a build process is needed to run:
 ```
 mvn -Pandroid-build clean install
+```
+
+### Generate engine artifact for editor exportation
+
+The editor needs a version of the engine artifact for the exportation process. The release process generate this artifact, but if it is needed to generate the artifact manually it is needed to run:
+```
+mvn clean package -pl :engine-desktop
+mvn -Pdo-nightly-release package -pl :engine-desktop
 ```
