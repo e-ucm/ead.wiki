@@ -115,4 +115,24 @@ And wee need to add it to the the scene element definition, so `scene.json` will
 }
 ```
 
- 
+### Engine Schema versioning
+
+To facilitate the migration between engine's model version, a ```es.eucm.ead.schame.Version``` class is generated automatically that contains the following properties:
+```java
+package es.eucm.ead.schema;
+
+/**
+ * Engine schema version
+ */
+public final class Version {
+    /**
+     * Maven artifact version.
+     */
+    public static final String POM_VERSION="1.0-SNAPSHOT";
+
+    /**
+     * Build time.
+     */
+    public static final String BUILD_TIME="20140410-1446";
+}
+```
