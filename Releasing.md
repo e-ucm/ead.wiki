@@ -160,6 +160,7 @@ The structure of these `update.json` files is defined through this [json schema]
   ]
 }
 ```
+To see more details on the supported *os codes*, see this [Wiki page](https://github.com/e-ucm/ead/wiki/Platform-version-names).
 Once all the release artifacts plus the ```update.json``` are generated, then they are uploaded to SourceForge.
 
 Because of the use of maven, and to avoid to have passwords inside the POM files, the developers need to configure their ```settings.xml``` file to include the following parameters:
