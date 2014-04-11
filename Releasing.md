@@ -131,32 +131,32 @@ The structure of these `update.json` files is defined through this [json schema]
 
 ```javascript
 {
-  version:"2.0.0",
+  version:"1.0-SNAPSHOT-201404101959",
   platforms:[
      {
         os: "multiplatform",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-multiplatform-2.0.0.zip/download"
-     },
-     {
-        os: "win32",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-win32-2.0.0.zip/download"
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform.zip/download"
      }, 
      {
-        os: "win64",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-win64-2.0.0.zip/download"
-     },
+        os: "multiplatform-jre-win32",
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-win32.zip/download"
+     }, 
      {
-        os: "macosx",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-macosx-2.0.0.zip/download"
-     },
+        os: "multiplatform-jre-win64",
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-win64.zip/download"
+     }, 
      {
-        os: "linux-i386",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-linux-i386-2.0.0.zip/download"
-     },
+        os: "multiplatform-jre-macosx",
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-macosx.zip/download"
+     }, 
      {
-        os: "linux-amd64",
-        url: "http://sourceforge.net/projects/e-adventure/files/stable/eadventure-editor-desktop-linux-amd64-2.0.0.zip/download"
-     }
+        os: "multiplatform-jre-linux-i386",
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-linux-i386.tar.gz/download"
+     }, 
+     {
+        os: "multiplatform-jre-linux-amd64",
+        url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-linux-amd64.tar.gz/download"
+     }, 
   ]
 }
 ```
