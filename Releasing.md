@@ -138,23 +138,23 @@ The structure of these `update.json` files is defined through this [json schema]
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform.zip/download"
      }, 
      {
-        os: "multiplatform-jre-win32",
+        os: "portable-jre-win32",
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-win32.zip/download"
      }, 
      {
-        os: "multiplatform-jre-win64",
+        os: "portable-jre-win64",
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-win64.zip/download"
      }, 
      {
-        os: "multiplatform-jre-macosx",
+        os: "portable-jre-macosx",
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-macosx.zip/download"
      }, 
      {
-        os: "multiplatform-jre-linux-i386",
+        os: "portable-jre-linux-i386",
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-linux-i386.tar.gz/download"
      }, 
      {
-        os: "multiplatform-jre-linux-amd64",
+        os: "portable-jre-linux-amd64",
         url: "http://sourceforge.net/projects/e-adventure/files/nightly/eadventure-editor-desktop-nightly-multiplatform-jre-linux-amd64.tar.gz/download"
      }, 
   ]
