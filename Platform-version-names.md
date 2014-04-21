@@ -1,15 +1,15 @@
 ## Portable
 ### Multiplatform
 multiplatform
-### Portable for Windows (JRE embedded)
-multiplatform-jre-win32
-multiplatform-jre-win64
+### Portable for Windows (JDK embedded)
+portable-jdk-win32
+portable-jdk-win64
 
-### Portable for Mac OSX (JRE embedded)
-multiplatform-jre-macosx
-### Portable for Linux (JRE embedded)
-multiplatform-jre-linux-i386
-multiplatform-jre-linux-amd64
+### Portable for Mac OSX (JDK embedded)
+portable-jdk-macosx
+### Portable for Linux (JDK embedded)
+portable-jdk-linux-i386
+portable-jdk-linux-amd64
 
 ## Platform installers
 ### Windows
