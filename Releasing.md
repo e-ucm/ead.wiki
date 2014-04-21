@@ -17,7 +17,7 @@ This artifact includes the authoring platform and the embedded engine that will 
 Desktop distribution includes both the binary version of our platform and *embedded JRE* and *embedded VLC* in order to minimize the dependencies and avoid any inconsistencies between the JRE/VLC used during development and the JRE used to run the editor. Note that this embedded JRE is a full JRE and is not related to [Java Embedded JRE](http://www.oracle.com/technetwork/java/embedded/overview/getstarted/index.html).
 
 Once installed the structure of the exploded artifact is as follows:
-* jre/ : This folder contains the binary distribution of the OpenJDK for the specific target platform ( Windows 32/64, Linux 32/64, Mac).
+* jdk/ : This folder contains the binary distribution of the OpenJDK for the specific target platform ( Windows 32/64, Linux 32/64, Mac).
 * libs/ : This folder contains the jar files that comprises the eAd platform:
    * The main jar file for the eAdventure editor application
    * An additional self-contained jar with dependencies for the engine. This jar file is used by the editor for supporting the exportation of the eAd games as self-contained jars.
