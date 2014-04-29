@@ -6,7 +6,7 @@ The illustrated example shows the general path-finding algorithm.
 
 Node expansion is the only "original" part, and is based on the observation that the only significant nodes in an optimal path within a polygon are start, finish, and polygon vertices. Using this observation, we can construct an optimal path from start to finish without having to build a full mesh.
 
-The decision of which nodes to expand follows the time-honoured [A* algorithm‎](en.wikipedia.org/wiki/A*_search_algorithm‎), using euclidean distance as the heuristic.
+The decision of which nodes to expand follows the time-honoured [A* algorithm‎](http://en.wikipedia.org/wiki/A*_search_algorithm‎), using euclidean distance as the heuristic.
 
 ## Perspective
 
