@@ -43,7 +43,7 @@ Variables carry a `$` before the name of the variable. Therefore, `$a` is a vari
 | boolean  | ```btrue``` ```bfalse```           |
 | integer  | ```i42``` ```i-123```              |
 | float    | ```f42``` ```f42.0``` ```f-1E-2``` |
-| string   | ```s"hi``` ```there"``` ```s"\""```|
+| string   | ```s"hi there"``` ```s"\""```      |
 
 * Variables must not contain spaces, and must use the ```$``` prefix
 * Operators must be separated by (at least) 1 space from operands. The operator in an expression is always the first word after the opening parenthesis: ```( operator operand... )```.
