@@ -36,6 +36,18 @@ The following prefixes are defined: `i` for integer (eg.: `i123`), `f` for float
 
 Variables carry a `$` before the name of the variable. Therefore, `$a` is a variable named `a`. Variable names are not typed - they must be looked up in a [VarsContext](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/VarsContext.java) to determine their actual types and values.  
 
+### Internal expression cheat sheet
+
+| types    | syntax                             |
+|----------|------------------------------------|
+| boolean  | ```btrue``` ```bfalse```           |
+| integer  | ```i42``` ```i-123```              |
+| float    | ```f42``` ```f42.0``` ```f-1E-2``` |
+| string   | ```s"hi``` ```there"``` ```s"\""```|
+
+* Variables must not contain spaces, and must use the ```$``` prefix
+* Operators must be separated by (at least) 1 space from operands. The operator in an expression is always the first word after the opening parenthesis: ```( operator operand... )```.
+
 ### Using expressions 
 
 To build an expression **from a string representation** (via parsing), use:
