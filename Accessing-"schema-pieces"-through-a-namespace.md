@@ -45,6 +45,7 @@ A a1 = new A();
 List<B> bs = new ArrayList<B>(); bs.add(b1);
 a1.set(1, bs);
 ```
+
 Using **Accessor** we can access any property contained in the object hierarchy. For example, we can access the **a value** through an id like:
 ```"a.a"```,
 which will return ```1```. Notice how the **"." is used to access properties in objects**.
