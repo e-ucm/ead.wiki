@@ -47,15 +47,15 @@ a1.set(1, bs);
 ```
 
 Using **Accessor** we can access any property contained in the object hierarchy. For example, we can access the **a value** through an id like:
-```"a.a"```,
-which will return ```1```. Notice how the **"." is used to access properties in objects**.
+`"a.a"`,
+which will return `1`. Notice how the **"." is used to access properties in objects**.
 
 Similarly, it is possible to access **b value** through an id like:
-```"a.bs[0].b"```,
-which will return ```2```. Notice that **[** and **]** are used to access elements in **objects of List type**.
+`"a.bs[0].b"`,
+which will return `2`. Notice that **[** and **]** are used to access elements in **objects of List type**.
 
 Also, it is possible to access **value c** through id:
-```"a.bs[0].cs<\"c1\">.c"```,
+`"a.bs[0].cs<\"c1\">.c"`,
 returning the value **3**. In this case, **<** and **>** are used to access elements placed into **Maps**.
 
 ## Purpose
