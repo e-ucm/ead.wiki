@@ -56,3 +56,4 @@
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
 * Other documentation
     * [Using Swing](https://github.com/e-ucm/ead/wiki/Using-Swing)
+    * [Accessor](https://github.com/e-ucm/ead/wiki/Accessing-%22schema-pieces%22-through-a-namespace)
