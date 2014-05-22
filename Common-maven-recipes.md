@@ -34,8 +34,17 @@ mvn -Pbuild-schema clean install java-formatter:format license:format
 
 ### Generate Editor's Skins
 The editor's skin is composed of several graphics assets. In order to optimize the loading time, a texture atlas is generated running this command:
+
 ```
 mvn clean install
+```
+
+If you want to overwrite existing skins, use `-Dskins.removeExisting=true`
+
+If you *only* want to regenerate skins, overwriting previous ones, use
+
+```
+mvn es.e-ucm.ead:ead-maven-plugin:generate-skins -Dskins.removeExisting=true
 ```
 
 ### Generate nightly releases
