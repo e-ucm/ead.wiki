@@ -1,6 +1,6 @@
 Currently eAdventure 2.0 is developed with Maven 3.1.1
 
-All the tasks related to the project build are done through one ore several [maven profiles](http://books.sonatype.com/mvnref-book/reference/profiles.html). The rest of this page describes the different scenarios and the build instructions (profiles' activation) in order to complete the task.
+All the tasks related to the project build are done through several [maven profiles](http://books.sonatype.com/mvnref-book/reference/profiles.html). The rest of this page describes the different scenarios and the build instructions (profiles' activation) in order to complete the task.
 
 ### Apply source format conventions and add license headers
 
