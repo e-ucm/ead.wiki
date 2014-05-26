@@ -68,6 +68,9 @@ This artifact will include a restricted version of the editor (may include less 
 
 The android artifact will be an .apk file that will available through Google Play, and also available for  direct download and manual installation.
 
+In order to create an .apk file you must execute the following command in the root folder of the project:
+ `mvn clean install -Peditor-android -Pandroid-build`
+
 ## Games
 
 The (desktop, fully-featured) editor will be able to export games as standalone products that will contain all the resources needed to be played, including:
