@@ -29,3 +29,16 @@ HUD.group              SCENE.group
                                             |--------|--------|---------|......|
                                             E1.group E2.group E3.group         EN.group
 ```
+Note: Ex means "whatever entity the scene has"
+
+It may look extrange that layers and entities are not directly added to the tree, but its groups instead. That's because [EngineEntity](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java) cannot be added directly to libgdx stage - all the "visual" stuff its placed into its [group](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java#L56) field.
+
+Entities can be added and removed to layers at will, but layer structure described above cannot be altered during gameplay.
+
+## Public API
+GameLayers basically offer two public methods for managing entities and layers:
+* addEntityToLayer: adds the given entity to the given layer.
+  This function is typically used after an entity is loaded, so it can be displayed.
+* clearLayer: empties all entities in the desired layer, but the sublayers. Can work recursively.
+
+The reader may miss a method for removing an entity from a layer. However, this is not necessary since it is done automatically when `gameLoop.removeEntity(Entity entity)` is called. See [GameLoop](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameLoop.java) for more information.
