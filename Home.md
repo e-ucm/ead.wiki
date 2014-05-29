@@ -30,7 +30,7 @@
 * [Engine](https://github.com/e-ucm/ead/wiki/eAdventure-Engine)
     * [Files paths and FileResolver](https://github.com/e-ucm/ead/wiki/File-paths)
     * [Binding Schema elements with Engine elements](https://github.com/e-ucm/ead/wiki/Bindings)
-    * Stage and coordinates system
+    * [Managing the game view - Game Layers](https://github.com/e-ucm/ead/wiki/Layers)
     * [Game loop and scene management](https://github.com/e-ucm/ead/wiki/Game-loop-and-scene-management)
     * IO
         * File Resolver
