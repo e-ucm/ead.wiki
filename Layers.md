@@ -35,6 +35,9 @@ It may look extrange that layers and entities are not directly added to the tree
 
 Entities can be added and removed to layers at will, but layer structure described above cannot be altered during gameplay.
 
+### Where are layers actually defined?
+The class [GameLayers](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameLayers.java) does not actually store the definition and structure of layers described above (HUD, SCENE, etc.). This definition is actually placed into [Layer](https://github.com/e-ucm/ead/blob/master/engine/schema/src/main/java/es/eucm/ead/schemax/Layer.java).
+
 ## Public API
 GameLayers basically offer two public methods for managing entities and layers:
 * addEntityToLayer: adds the given entity to the given layer.
