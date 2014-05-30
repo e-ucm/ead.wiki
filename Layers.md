@@ -37,6 +37,11 @@ Entities can be added and removed to layers at will, but layer structure describ
 
 ### Where are layers actually defined?
 The class [GameLayers](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameLayers.java) does not actually store the definition and structure of layers described above (HUD, SCENE, etc.). This definition is actually placed into [Layer](https://github.com/e-ucm/ead/blob/master/engine/schema/src/main/java/es/eucm/ead/schemax/Layer.java).
+Layer contains an enum with the list of layers. Take into account that the order in the list matters. Layers are added to the view as they are defined in this enum, so they should appear on the list in reverse order as they must be drawn.
+
+The string associated to each layer also matters. If a layer has to be attached to another layer (child), its name should start with the name of the parent, followed by an underscore (_).
+Example: scene_contents is a child of scene.
+Root layers cannot have underscores.
 
 ## Public API
 GameLayers basically offer two public methods for managing entities and layers:
