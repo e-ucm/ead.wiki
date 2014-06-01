@@ -13,19 +13,12 @@ The whole update process starts by invoking [startUpdateProcess()](https://githu
 
 This actually generates a network request, encapsulated as a [BackgroundTask](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/background/BackgroundTask.java). The update process stops until response to the request is obtained from **RequestHelper**, a tool that of the network-tools project.</li>
   <li><b>
-  [checkUpdateNeeded(UpdateInfo)](https://github.com/e-ucm/ead/blob/master/editor/desktop/src/main/java/es/eucm/ead/editor/control/updatesystem/Updater.java#L284)
-  </b>If (1) succeeds, it invokes
-  {@link #checkUpdateNeeded(es.eucm.ead.editor.control.appdata.UpdateInfo)}
-  with the {@link es.eucm.ead.editor.control.appdata.UpdateInfo} object
-  retrieved by the {@link es.eucm.network.requests.RequestHelper}. This method
-  compares the remote app version read with the one stored in this application.
+  [checkUpdateNeeded(UpdateInfo)](https://github.com/e-ucm/ead/blob/master/editor/desktop/src/main/java/es/eucm/ead/editor/control/updatesystem/Updater.java#L284).
+  </b>If (1) succeeds, it invokes this method, passing the [UpdateInfo](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/appdata/UpdateInfo.java) object retrieved by the RequestHelper. This method compares the remote app version read with the one stored in this application.
+
   If local version < remote version, the process continues</li>
-  <li><b>{@link #askUserConfirmation(String)}</b>If update is needed, asks the
-  user for a confirmation through a dialog. The process stops until the user
-  confirms or denies the update. If the user confirms the update, this method
-  invokes the last phase:</li>
-  <li><b>{@link #update(String)}. </b>The update system requests the
-  {@link es.eucm.ead.editor.control.Controller} to open a browser with the page
-  for downloading the new application bundle, which was specified in the
-  {@link es.eucm.ead.editor.control.appdata.UpdateInfo} object.</li>
+
+  <li><b>[askUserConfirmation(String)](https://github.com/e-ucm/ead/blob/master/editor/desktop/src/main/java/es/eucm/ead/editor/control/updatesystem/Updater.java#L326).</b>If update is needed, asks the user for a confirmation through a dialog. The process stops until the user confirms or denies the update. If the user confirms the update, this method invokes the last phase:</li>
+
+  <li><b>[update(String)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/updatesystem/Updater.java#L374). </b>The update system requests the [Controller](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java) to open a browser with the page for downloading the new application bundle, which was specified in the [UpdateInfo](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/appdata/UpdateInfo.java) object.</li>
   </ol>
