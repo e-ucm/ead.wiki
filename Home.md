@@ -52,6 +52,7 @@
     * [Tracker](https://github.com/e-ucm/ead/wiki/Tracker)
     * [Bugr - eAdventure bug tracker system](https://github.com/e-ucm/bugr)
     * [Game exportation](https://github.com/e-ucm/ead/wiki/Exporting-Games)
+    * [Checking app updates (desktop)](https://github.com/e-ucm/ead/wiki/Update-System)
 * [Remote communication](https://github.com/e-ucm/ead/wiki/Remote-communication)
 * [Release Process](https://github.com/e-ucm/ead/wiki/Releasing)
 * Other documentation
