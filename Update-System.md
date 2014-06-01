@@ -22,3 +22,6 @@ This actually generates a network request, encapsulated as a [BackgroundTask](ht
 
   <li><b>[update(String)](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/updatesystem/Updater.java#L374). </b>The update system requests the [Controller](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/Controller.java) to open a browser with the page for downloading the new application bundle, which was specified in the [UpdateInfo](https://github.com/e-ucm/ead/blob/master/editor/core/src/main/java/es/eucm/ead/editor/control/appdata/UpdateInfo.java) object.</li>
   </ol>
+
+## Associated action
+The [CheckUpdates](https://github.com/e-ucm/ead/blob/master/editor/desktop/src/main/java/es/eucm/ead/editor/control/actions/editor/CheckUpdates.java) action allows starting the whole process easily. It is now being used just once each time the application is initialized. See [EditorDesktop](https://github.com/e-ucm/ead/blob/master/editor/desktop/src/main/java/es/eucm/ead/editor/EditorDesktop.java#L215).
