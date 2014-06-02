@@ -34,7 +34,7 @@ HUD.group              SCENE.group
 ```
 Note: Ex means "whatever entity the scene has"
 
-It may look extrange that layers and entities are not directly added to the tree, but its groups instead. That's because [EngineEntity](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java) cannot be added directly to libgdx stage - all the "visual" stuff its placed into its [group](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java#L56) field.
+It may look strange that layers and entities are not directly added to the tree, but its groups instead. That's because [EngineEntity](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java) cannot be added directly to libgdx stage - all the "visual" stuff its placed into its [group](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/entities/EngineEntity.java#L56) field.
 
 Entities can be added and removed to layers at will, but layer structure described above cannot be altered during gameplay.
 
