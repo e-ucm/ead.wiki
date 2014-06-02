@@ -19,7 +19,7 @@ When the game is exported as a JAR game, the flow is as follows:
 
 1. An ExportGame action is created by the UI. (`Controller.action(ExportGame.class);`)
 
-2. The ExportGame action determines the location (i.e.) of the output jar file by asking the user. It also determines the location (i.e. path) of the engine library used for creating the output file. This is a property provided in the [release.json](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json) file. Once both locations are determined, `EditorIO.exportGameAsJar` is invoked.
+2. The ExportGame action determines gets location (i.e.) of the output jar as an argument. It also determines the location (i.e. path) of the engine library used for creating the output file. This is a property provided in the [release.json](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json) file. Once both locations are determined, `EditorIO.exportGameAsJar` is invoked.
 
 3. `EditorIO.exportGameAsJar` saves the game model that is open in the editor without removing any additional editor-related information that is not strictly necessary to run the game. This lightens the resulting file a little. The game is saved to a temporal folder.
 
