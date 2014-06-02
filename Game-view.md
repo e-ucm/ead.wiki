@@ -1,4 +1,7 @@
-## What are engine layers?
+## What is the game view?
+The game view encapsulates all the visual elements that are rendered onto the screen using [LibGdx's stage](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Stage.html). 
+
+## Layered structure
 What the game engine shows to the user is structured in **layers**. In this context a layer is just a way to "make things appear" following a specified order, as to control the Z position of elements by groups.
 
 This is typical in games. Most games usually render stuff on top of the virtual world, like a [HUD](http://en.wikipedia.org/wiki/HUD_(video_gaming)), text, etc.
@@ -11,12 +14,12 @@ Currently, the eAdventure game engine supports four layers:
   2. **SCENE_CONTENT**. To host all elements (entities) that the current scene comprises. By default, when a new entity is loaded and added to the game, it is put into this layer. This one is rendererd behind the other three. 
 
 ## Implementation
-[GameLayers](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameLayers.java) is the class that hosts most of the logic for the layers. It extends [libgdx's WidgetGroup](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/WidgetGroup.html) and it is the root element in the engine view hierarchy.
+[GameView](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameView.java) is the class that hosts most of the logic for the layers. It extends [libgdx's WidgetGroup](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/ui/WidgetGroup.html) and it is the root element in the engine view hierarchy.
 
-**GameLayers** treats each layer as a **"special entity"**. They are special because they are not actually added to the game engine, so they cannot be removed by accident. Each layer is created and added to its parent layer (e.g. scene_content) or directly to GameLayers:
+**GameView** treats each layer as a **"special entity"**. They are special because they are not actually added to the game engine, so they cannot be removed by accident. Each layer is created and added to its parent layer (e.g. scene_content) or directly to GameView:
 
 ```
-GameLayers (root view)
+GameView (root view)
 |
 |------------------------
 |                       |
@@ -36,7 +39,7 @@ It may look extrange that layers and entities are not directly added to the tree
 Entities can be added and removed to layers at will, but layer structure described above cannot be altered during gameplay.
 
 ### Where are layers actually defined?
-The class [GameLayers](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameLayers.java) does not actually store the definition and structure of layers described above (HUD, SCENE, etc.). This definition is actually placed into [Layer](https://github.com/e-ucm/ead/blob/master/engine/schema/src/main/java/es/eucm/ead/schemax/Layer.java).
+The class [GameView](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/GameView.java) does not actually store the definition and structure of layers described above (HUD, SCENE, etc.). This definition is actually placed into [Layer](https://github.com/e-ucm/ead/blob/master/engine/schema/src/main/java/es/eucm/ead/schemax/Layer.java).
 Layer contains an enum with the list of layers. Take into account that the order in the list matters. Layers are added to the view as they are defined in this enum, so they should appear on the list in reverse order as they must be drawn.
 
 The string associated to each layer also matters. If a layer has to be attached to another layer (child), its name should start with the name of the parent, followed by an underscore (_).
@@ -44,7 +47,7 @@ Example: scene_contents is a child of scene.
 Root layers cannot have underscores.
 
 ## Public API
-GameLayers basically offer two public methods for managing entities and layers:
+GameView basically offers two public methods for managing entities and layers:
 * addEntityToLayer: adds the given entity to the given layer.
   This function is typically used after an entity is loaded, so it can be displayed.
 * clearLayer: empties all entities in the desired layer, but the sublayers. Can work recursively.
