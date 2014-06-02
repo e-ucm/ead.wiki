@@ -19,10 +19,16 @@ When the game is exported as a JAR game, the flow is as follows:
 
 1. An ExportGame action is created by the UI. (`Controller.action(ExportGame.class);`)
 
-2. The ExportGame action gets the location (i.e.) of the output jar as an argument. It also determines the location (i.e. path) of the engine library used for creating the output file. This is a property provided in the [release.json](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json) file. Once both locations are determined, `EditorIO.exportGameAsJar` is invoked.
+2. The ExportGame action gets the location (i.e.) of the output jar as an argument. It also gets the location (i.e. path) of the engine library used for creating the output file. This is a property provided in the [release.json](https://github.com/e-ucm/ead/blob/master/build-tools/generators/src/main/resources/appdata/release.json) file. 
+`ExportGame` also receives as a third argument [ExportCallback](https://github.com/e-ucm/ead/blob/master/editor/exporter/src/main/java/es/eucm/ead/editor/exporter/ExportCallback.java), a callback that gets updates on how the exportation process goes.
 
-3. `EditorIO.exportGameAsJar` saves the game model that is open in the editor without removing any additional editor-related information that is not strictly necessary to run the game. This lightens the resulting file a little. The game is saved to a temporal folder.
+The action collects all three elements and delegates to [Exporter](https://github.com/e-ucm/ead/blob/master/editor/exporter/src/main/java/es/eucm/ead/editor/exporter/Exporter.java).
 
-4. EditorIO copies recursively the images/ folder with the images of the game to the temporal folder. After this step, the temporal folder contains one single assets/ subfolder that contains game.json, scenes/sceneX.json and also images/.
+3. [Exporter](https://github.com/e-ucm/ead/blob/master/editor/exporter/src/main/java/es/eucm/ead/editor/exporter/Exporter.java) is placed into a separate project so it can be also used without the editor. The [ExporterApplication](https://github.com/e-ucm/ead/blob/master/editor/exporter/src/main/java/es/eucm/ead/editor/exporter/ExporterApplication.java) tool can be used for that purpose. It is devised as a command line tool that gets a list of game projects (source), a list of target jar files (destiny), the location of the engine jar file and which gets the games exported. 
 
-5. EditorIO merges the contents of the temporal folder plus the contents of the engine jar file into the output file.
+Exporter does something quite simple:
+  1. It copies all binary files (e.g. images) to a temp folder.
+  2. Iterates through model entities in the game project and gets them cloned without any EditorComponent. That gets a clean model with just the information the engine needs.
+  3. Saves the cloned entities to the temp folder.
+  4. Merges the temp folder and the engine jar lib into the target destination.
+  5. Cleans up the temp folder.
