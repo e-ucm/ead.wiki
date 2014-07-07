@@ -14,7 +14,7 @@ Following the tracks of [the gdx-video pull request](https://github.com/libgdx/l
 sudo apt-get build-dep ffmpeg
 sudo apt-get install mingw-w64 mingw-w64-tools
 sudo apt-get install g++-multilib
-sudo apt-get install libavcodec-dev
+sudo apt-get install libavcodec-dev libavformat-dev
 ```
 - see also: https://github.com/rdp/ffmpeg-windows-build-helpers
 - and: https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu
