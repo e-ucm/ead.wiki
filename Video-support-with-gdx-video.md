@@ -15,3 +15,4 @@ sudo apt-get build-dep ffmpeg
 sudo apt-get install mingw-w64 mingw-w64-tools
 ```
 - see also: https://github.com/rdp/ffmpeg-windows-build-helpers
+- and: https://trac.ffmpeg.org/wiki/CompilationGuide/Ubuntu
