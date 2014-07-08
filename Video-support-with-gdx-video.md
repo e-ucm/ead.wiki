@@ -13,7 +13,7 @@ Following the tracks of [the gdx-video pull request](https://github.com/libgdx/l
 ```
 sudo apt-get build-dep ffmpeg
 sudo apt-get install mingw-w64 mingw-w64-tools
-sudo apt-get install g++-multilib
+sudo apt-get install g++-multilib g++-mingw-w64-i686 g++-mingw-w64-x86-64
 sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev
 ```
 - see also: https://github.com/rdp/ffmpeg-windows-build-helpers
