@@ -39,12 +39,10 @@ The editor's skin is composed of several graphics assets. In order to optimize t
 mvn clean install
 ```
 
-If you want to overwrite existing skins, use `-Dskins.removeExisting=true`
-
 If you *only* want to regenerate skins, overwriting previous ones, use
 
 ```
-mvn es.e-ucm.ead:ead-maven-plugin:generate-skins -Dskins.removeExisting=true
+mvn es.e-ucm.ead:ead-maven-plugin:generate-skins
 ```
 
 ### Generate nightly releases
