@@ -29,7 +29,7 @@ Source code formatting and checking license header is done automatically as part
 Part of the eAdventure code base is generated automatically using a data model defined using [JSON schema](http://json-schema.org/). To (re)generate the model classes you need to run:
 ```
 # This generates the model classes and adjust the formatting and add the header license
-mvn -Pbuild-schema clean install java-formatter:format license:format
+mvn -Pbuild-schema clean install
 ```
 
 ### Generate Editor's Skins
