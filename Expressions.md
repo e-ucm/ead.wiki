@@ -28,9 +28,9 @@ Internally, this is currently stated using a lisp-like, type-prefixed syntax:
 ```
    ( lt i100 ( + ( * $levelScore i10 ) ( * $bonusPoints i2 ) ) )
 ```
-although this syntax is strictly for ease of parsing, since once the editor is complete expressions will never need to be edited by hand. `lt` represents "less than", and is equivalent to a mathematical `<`. _A full list of supported operations can be found in the [OperatorFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators/OperatorFactory.java)._
+although this syntax is strictly for ease of parsing, since once the editor is complete expressions will never need to be edited by hand. `lt` represents "less than", and is equivalent to a mathematical `<`. _A full list of supported operations can be found in the [OperationsFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators/OperationsFactory.java)._
 
-Type-safety is ensured by using prefixes to indicate the type of all literals. The types of expressions depend on their operators, and we explicitly allow certain kinds of type-casts (for example, ` ( + i1 f2.1416 )` is equivalent to `f3.1416` ).
+Type-safety is ensured by using prefixes to indicate the type of all literals. The types of expressions depend on their operations, and we explicitly allow certain kinds of type-casts (for example, ` ( + i1 f2.1416 )` is equivalent to `f3.1416` ).
 
 The following prefixes are defined: `i` for integer (eg.: `i123`), `f` for float (eg.: `i3.1416`), `b` for boolean (either `bfalse` or `btrue`), and `s` for string. Strings must be quoted and can contain anything except for unescaped quotes; for instance, `s"printf(\"hello world\");"` is a valid string, but `shello` or `s"hi"there"` are considered syntax errors.
 
@@ -46,13 +46,13 @@ Variables carry a `$` before the name of the variable. Therefore, `$a` is a vari
 | string   | ```s"hi there"``` ```s"\""```      |
 
 * Variables must not contain spaces, and must use the ```$``` prefix
-* Operators must be separated by (at least) 1 space from operands. The operator in an expression is always the first word after the opening parenthesis: ```( operator operand... )```.
+* Operators must be separated by (at least) 1 space from operands. The operation in an expression is always the first word after the opening parenthesis: ```( operation operand... )```.
 
 ### Using expressions 
 
 To build an expression **from a string representation** (via parsing), use:
 ```java
-   OperatorFactory of = new OperatorFactory();
+   OperationFactory of = new OperationFactory();
    Expression expression = null;
    try {
        expression = Parser.parse(
@@ -100,7 +100,7 @@ You can evaluate an expression for a given VarsContext by using:
 
 ### Adding new operations
 
-To add a new operation, have a look at [the operators package](https://github.com/e-ucm/ead/tree/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators). You will need to write a new class in that package that extends [Operation](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java), and register this new class (to make it available for use during parsing and programmatic expression construction) in the [OperatorFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators/OperatorFactory.java).
+To add a new operation, have a look at [the operators package](https://github.com/e-ucm/ead/tree/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators). You will need to write a new class in that package that extends [Operation](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/Operation.java), and register this new class (to make it available for use during parsing and programmatic expression construction) in the [OperatorFactory](https://github.com/e-ucm/ead/blob/master/engine/core/src/main/java/es/eucm/ead/engine/expressions/operators/OperationsFactory.java).
 
 
 
