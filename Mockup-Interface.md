@@ -8,12 +8,12 @@ This is a test
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/camera80x80.png)| Editing a scene | Takes a photo and adds it to the scene |
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/clone80x80.png)| Element context-menu (editing a scene) | Creates an exact copy of the current element, and places it on top of the original | 
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| Editing text or painting (editing a scene) | Opens up a color-picker, allowing you to interactively change the color of the selected text or the line that you are drawing |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/conversation80x80.png)| Current element (editing a scene) | Adds a dialogue bubble that will be shown when the current element is clicked |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/decrease80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/effects80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/eraser80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/gateway80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/gateway_reverse80x80.png)| (Insert description here)|
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/conversation80x80.png)| Current element (editing a scene) | Adds a dialogue speech bubble that will be shown when the current element is clicked. During play, the dialogue can be closed by touching anywhere on the screen. |
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/decrease80x80.png)| Animation effect (editing a scene) | Smoothly changes the size of the element over and over again |
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/effects80x80.png)| Current element (editing a scene) | Opens the element's effects chooser, allowing you to toggle different animations on and off. The animations themselves are only visible while the game is played |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/eraser80x80.png)| Painting (editing a scene) | Removes previous paint, or in other words, paints with a "transparent" color. Use it to fix mistakes when painting | 
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/gateway80x80.png)| Editing a scene | Adds a door that, when touched during play, switches to a new, empty scene (which you can edit as any other scene). The other scene has another door that, when touched, will lead back to the current scene. |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/gateway_reverse80x80.png)| Current element (editing a scene) | When the current element is touched during play, the game will switch to the scene that you specify |
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/horizontal_move80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/increase80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/info80x80.png)| (Insert description here)|
