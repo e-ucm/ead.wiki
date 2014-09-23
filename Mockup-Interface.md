@@ -1,15 +1,14 @@
 This is a test
 
-|Button   | Description  |
-|---|---|
-| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/back80x80.png)| Allows you to return to the editing view when playing the game. Only visible (on the upper-left corner) while playing.  |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/android_gallery80x80.png)| (Insert description here)|
-description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/blink80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/camera80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/clone80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/conversation80x80.png)| (Insert description here)|
+|Button | Context | Description  |
+|---|---|---|
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/back80x80.png)| Playing | Returns to the scene-editing view when playing the game |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/android_gallery80x80.png)| Editing a scene | Adds an existing image from the memory of your Android device |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/blink80x80.png)| Animation effect (editing a scene) | Makes the element smoothly fade in and out over and over again |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/camera80x80.png)| Editing a scene | Takes a photo and adds it to the scene |
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/clone80x80.png)| Element context-menu (editing a scene) | Creates an exact copy of the current element, and places it on top of the original | 
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| Editing text or painting (editing a scene) | Opens up a color-picker, allowing you to interactively change the color of the selected text or the line that you are drawing |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/conversation80x80.png)| Current element (editing a scene) | Adds a dialogue bubble that will be shown when the current element is clicked |
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/decrease80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/effects80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/eraser80x80.png)| (Insert description here)|
