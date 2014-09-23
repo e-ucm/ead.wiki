@@ -29,12 +29,12 @@ This is a test
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/redo80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/remove80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/reorderAZ80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images//reorderZA80x80.png)| (Insert description here)|
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/reorderZA80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/repository80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/rotate80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/rubber80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/search80x80.png)| (Insert description here)|
-| ![](https://github.com/e-ucm/ead/master/assets-raw/skins-raw/mockup/images/settings80x80.png)| (Insert description here)|
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/settings80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup/images/share80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/sound80x80.png)| (Insert description here)|
 | ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/text80x80.png)| (Insert description here)|
