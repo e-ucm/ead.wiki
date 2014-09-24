@@ -2,6 +2,14 @@ Currently eAdventure 2.0 is developed with Maven 3.1.1
 
 All the tasks related to the project build are done through several [maven profiles](http://books.sonatype.com/mvnref-book/reference/profiles.html). The rest of this page describes the different scenarios and the build instructions (profiles' activation) in order to complete the task.
 
+## Install Android non-mavenized dependencies
+
+```
+git clone https://github.com/e-ucm/maven-android-sdk-deployer.git
+cd maven-android-sdk-deployer
+mvn install -Pgoogle-play-services
+```
+
 ### Apply source format conventions and add license headers
 
 As a prior step to create PR you need to format properly the generated code. Just in case you do not have configured your IDE to do it automatically for you, you need to make sure to run:
