@@ -1,16 +1,8 @@
-eAdventure Mockup
-=================
+eAdventure Game Mockup Editor
+=============================
 
 The app
 -------
-
-  **eAdventure Mockup** is a stand-alone application for mobile devices running Android that allows quick development of simple games. These games can be seen as prototypes ("mockups") of the more complex versions that can be developed using the desktop-only **eAdventure Editor**. Both applications complement each other:
-
-  - **eAdventure Mockup** is for mobile devices (Android), which are very well suited to quick capture of art assets (via the devices' camera and the use of painting) and scene-composition (using your fingers to place elements), and are great for showing your work to others to elicit comments. It has a reduced set of options, which makes for a cleaner, more intuitive interface. No programming background is required. Games created with **eAdventure Mockup** can be enhanced using **eAdventure Editor**, which can also be used to package them for other platforms.
-  - **eAdventure Editor** is intended for desktop use, and has more powerful, flexible and complex user-interfaces that can take longer to learn. Programming experience, while not strictly necessary, allows easier development of larger, richer games. Games created with **eAdventure Editor**  _can_ be played back on **eAdventure Mockup**  (or packaged in a variety of formats, including as stand-alone Android apps), but they _cannot be modified_ using **eAdventure Mockup** .
-
-The interface
--------------
 
   eAdventure **games** are composed of **scenes** that link to each other, and which are somewhat similar to slides in programs such as MS PowerPoint, but much more interactive. Everything in a scene (images, drawings, text) can be animated and respond to user actions and the "state of the game", which is kept in its variables.
 
@@ -139,5 +131,5 @@ The interface
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/clone80x80.png)| Copies the element. You can paste an exact copy into any scene using the paste button (<img width=20 src="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/paste80x80.png"/>)). | 
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/effects80x80.png)| Opens the element in a photo editor such as Pixlr Express, allowing you to replace it with an edited version |
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/remove80x80.png)| Removes the element from the scene. Don't worry, you can undo (<img width=20 src="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/undo80x80.png"/>) this |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/pencil80x80.png)| Changes the contents of this (only for text elements) |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| Changes the color of this text (only for text elements) |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/pencil80x80.png)| Changes the text that appears in this element (only for text elements) |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| pens up a color-picker, allowing you to interactively change the color of the selected text (only for text elements) |
