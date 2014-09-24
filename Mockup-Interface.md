@@ -136,8 +136,8 @@ The interface
 |-------|--------------|
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/toback80x80.png)| Moves the element in *front* of other overlapping elements |
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/tofront80x80.png)| Moves the element *behind* other overlapping elements |
-| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/clone80x80.png)| Copies the element. You can paste an exact copy into any scene using the paste button (<img width=20 href="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/paste80x80.png"/>)). | 
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/clone80x80.png)| Copies the element. You can paste an exact copy into any scene using the paste button (<img width=20 src="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/paste80x80.png"/>)). | 
 | ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/effects80x80.png)| Opens the element in a photo editor such as Pixlr Express, allowing you to replace it with an edited version |
-| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/remove80x80.png)| Removes the element from the scene. Don't worry, you can undo (<img width=20 href="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/undo80x80.png"/>) this |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/pencil80x80.png)| Changes the text that appears in this element (only for text elements) |
-| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| pens up a color-picker, allowing you to interactively change the color of the selected text (only for text elements) |
+| ![](https://github.com/e-ucm/ead/blob/master/assets-raw/skins-raw/mockup-hdpi/images/remove80x80.png)| Removes the element from the scene. Don't worry, you can undo (<img width=20 src="https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/undo80x80.png"/>) this |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/pencil80x80.png)| Changes the contents of this (only for text elements) |
+| ![](https://github.com/e-ucm/ead/blob/gh-pages/images/buttons/colorpicker80x80.png)| Changes the color of this text (only for text elements) |
