@@ -2,7 +2,7 @@ Currently eAdventure 2.0 is developed with Maven 3.1.1
 
 All the tasks related to the project build are done through several [maven profiles](http://books.sonatype.com/mvnref-book/reference/profiles.html). The rest of this page describes the different scenarios and the build instructions (profiles' activation) in order to complete the task.
 
-## Install Android non-mavenized dependencies
+## Install non-mavenized Android dependencies
 
 ```
 git clone https://github.com/e-ucm/maven-android-sdk-deployer.git
