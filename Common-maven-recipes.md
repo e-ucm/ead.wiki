@@ -72,3 +72,14 @@ The editor needs a version of the engine artifact for the exportation process. T
 mvn clean package -pl :engine-desktop
 mvn -Pdo-nightly-release package -pl :engine-desktop
 ```
+
+### Generate repo-library (bundled, with all resources)
+The utility for creating repository elements and libraries for mokap is created using the profile "bundle" in project repo-builder:
+```
+mvn clean package -pl :repo-builder
+mvn -Pbundle package -pl :repo-builder
+```
+This will generate, under target/, the "jar-with-dependencies" file that you can just run to regenerate the repo, and the zipped sources.
+In case you just want to get them already compiled, you can use the next links:
+* [Runnable jar](https://www.dropbox.com/s/td6jaiezaqkesdy/repo-builder-1.0-SNAPSHOT-jar-with-dependencies.jar?dl=0): https://www.dropbox.com/s/td6jaiezaqkesdy/repo-builder-1.0-SNAPSHOT-jar-with-dependencies.jar?dl=0
+* [Sources](https://www.dropbox.com/s/c7iw7jrbd11e85g/repo-builder-1.0-SNAPSHOT-src.zip?dl=0): https://www.dropbox.com/s/c7iw7jrbd11e85g/repo-builder-1.0-SNAPSHOT-src.zip?dl=0
