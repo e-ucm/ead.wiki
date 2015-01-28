@@ -9,8 +9,8 @@
 		parallax(firstScene.getChildren().get(0), 0F);
 		// Create up and down rocks as children of the main scene entity. Get them
                 // aligned automatically. 
-		entity(firstScene, "rocks-up.png", VerticalAlign.DOWN, HorizontalAlign.LEFT)
-				.centerOrigin().parallax(0.5f);
+		entity(firstScene, "rocks-up.png", VerticalAlign.DOWN, 
+                        HorizontalAlign.LEFT).centerOrigin().parallax(0.5f);
 		entity(firstScene, assets[2], VerticalAlign.UP, HorizontalAlign.LEFT)
 				.centerOrigin().parallax(0.5f);
 
