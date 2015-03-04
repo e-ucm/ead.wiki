@@ -3,7 +3,7 @@ We add new features to eAdventure using branches, but the most stable code is al
 The Git command to clone the repo is:
 
 ``
-git clone https://github.com/eucm/ead
+git clone https://github.com/e-ucm/ead
 ``
 
 You may want to check that you have all the necessary tools to run & develop eAdventure. 
